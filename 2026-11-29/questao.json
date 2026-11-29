@@ -1,0 +1,29 @@
+{
+  "edicao": 8,
+  "id_banco": "enare-2024-q92",
+  "banca": "ENARE 2024 (4ª edição), questão 92",
+  "pergunta_resumo": "Homem de 62 anos, hipertenso e tabagista, em uso de losartana, com potássio de 5,6 mEq/L e pesquisa imunoquímica de sangue oculto nas fezes positiva: qual é a conduta?",
+  "enunciado": "Um senhor de 62 anos, portador de HAS e tabagista, comparece à UBS para trazer os resultados de seus exames de rotina. Ele faz uso de losartana 50 mg BID e anlodipino 5 mg MID e apresenta bom controle de pressão arterial. A seguir estão os resultados dos exames desse paciente:\nHemoglobina: 14,3 mg/dl / Leucócitos: 7200/mm3 / Plaquetas: 230.000/mm3 / Potássio: 5,6 mEq/L / Sódio: 143 mEq/L / Ácido Úrico: 4,3 mg/dl / Glicose: 93 mg/dl / HbA1c: 5,4% / Creatinina: 0,8 mg/dl.\nSangue oculto nas fezes (imunohistoquímica): positivo / Colesterol total: 122 / Col. HDL: 46 / Col. LDL: 68 / Relação albumina-creatinina: 3,2 mg/g.\nDiante desse quadro, qual é a conduta mais adequada?",
+  "alternativas": {
+    "A": "O paciente apresenta hipercalemia, sendo necessária a prescrição de diuréticos de alça para controle do potássio. Ele deve também ser referenciado para realização de colonoscopia para rastreio de câncer de cólon.",
+    "B": "O paciente apresenta hipercalemia, sendo necessária a prescrição de diuréticos de alça para controle do potássio. Ele deve também repetir o exame de sangue oculto nas fezes, uma vez que são necessárias 3 amostras positivas.",
+    "C": "O paciente apresenta hipercalemia, sendo necessária a suspensão da losartana para controle do potássio, devendo ser substituída por atenolol, que também é um medicamento de primeira linha para tratamento da HAS. Ele deve também ser referenciado para realização de colonoscopia para rastreio de câncer de cólon.",
+    "D": "O paciente apresenta hipercalemia, sendo necessária a suspensão da losartana para controle do potássio, devendo ser substituída por indapamida, que também é um medicamento de primeira linha para tratamento da HAS. Ele deve também ser referenciado para realização de colonoscopia para rastreio de câncer de cólon.",
+    "E": "O paciente apresenta hipercalemia, sendo necessária a suspensão da losartana para controle do potássio, devendo ser substituída por indapamida, que também é um medicamento de primeira linha para tratamento da HAS. Ele deve também repetir o exame de sangue oculto nas fezes, uma vez que são necessárias 3 amostras positivas."
+  },
+  "gabarito": "D",
+  "gabarito_texto": "Suspender a losartana e trocar por indapamida, e encaminhar para colonoscopia.",
+  "comentario": "O gabarito continua D. São duas decisões na mesma questão. Primeira: potássio de 5,6 mEq/L em uso de losartana é hipercalemia ligada ao bloqueador do receptor de angiotensina; sem albuminúria que justifique mantê-lo (relação albumina-creatinina de 3,2 mg/g, normal), a conduta é suspender a losartana e trocar por outra classe de primeira linha, como o diurético tipo tiazídico indapamida, que ainda ajuda a baixar o potássio. Segunda, que é o tema do Radar #4: as Diretrizes Brasileiras do Rastreamento do Câncer de Cólon e Reto (Portaria Conjunta SAES/SCTIE nº 104, DOU de 28/10/2026) adotam o teste imunoquímico fecal (FIT) dos 50 aos 75 anos, a cada 2 anos, com corte de 50 ng/mL. Um único FIT positivo já indica colonoscopia; o teste não é repetido. A exigência de 3 amostras vinha do antigo teste do guaiaco e não vale para o FIT.",
+  "por_que_nao": {
+    "A": "Diurético de alça só para baixar o potássio não resolve a causa: o problema é a losartana, que precisa ser suspensa.",
+    "B": "Erra duas vezes: mantém a losartana e manda repetir o sangue oculto, quando um único FIT positivo já indica colonoscopia.",
+    "C": "Acerta a colonoscopia, mas o atenolol não é primeira linha na hipertensão sem indicação específica, como pós-infarto ou insuficiência cardíaca.",
+    "E": "Acerta a troca por indapamida, mas o FIT positivo não se repete: o caminho é a colonoscopia."
+  },
+  "bonus_pergunta": "Pelas Diretrizes Brasileiras de 2026, se o FIT desse senhor viesse negativo, quando ele faria o próximo teste? E qual é o corte do FIT?",
+  "bonus": "Novo FIT em 2 anos, enquanto ele estiver entre 50 e 75 anos. O corte do teste é 50 ng/mL. Se a colonoscopia feita depois de um FIT positivo não mostrar pólipo adenomatoso nem câncer, e ele seguir sem sintomas ou fator de risco adicional, volta ao rastreamento com FIT.",
+  "fonte": "Diretrizes Brasileiras do Rastreamento do Câncer de Cólon e Reto (Portaria Conjunta SAES/SCTIE nº 104, de 20/10/2026, DOU de 28/10/2026) · https://www.gov.br/conitec/pt-br/assuntos/avaliacao-de-tecnologias-em-saude/protocolos-clinicos-e-diretrizes-terapeuticas/diretrizes-brasileiras-db",
+  "tema": "Rastreamento do câncer colorretal",
+  "subtema": "FIT positivo indica colonoscopia; hipercalemia por BRA",
+  "origem": "Oficial"
+}
