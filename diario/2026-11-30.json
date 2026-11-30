@@ -1,0 +1,21 @@
+{
+  "data": "2026-11-30",
+  "gerado_em": "2026-11-30T07:17:30-03:00",
+  "itens": [],
+  "fontes_conferidas": 29,
+  "fontes_que_nao_abriram": [
+    "Diário Oficial da União (erro 502 nas edições de 27 e 30/11 e na busca; portarias SAES/SECTICS não conferidas)",
+    "SBEM (erro 503 / tempo esgotado)",
+    "FEBRASGO (lista de notícias sem itens datados)",
+    "NICE (erro 403)",
+    "NCCN (erro 403)",
+    "ACOG (erro 402)",
+    "ESMO (página 404 / vazia)",
+    "EASL (erro 404)",
+    "Abertura parcial: ADA (Diabetes Care erro 403; página do Standards of Care abriu, ainda edição 2026), IDSA, AAP e AASLD (listas sem datas)"
+  ],
+  "blog": {
+    "importante": false,
+    "motivo": "Nenhuma diretriz nova ou atualizada com mudança de conduta foi publicada nas fontes oficiais entre 27 e 30/11."
+  }
+}
