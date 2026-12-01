@@ -25,5 +25,10 @@
  "blog": {
   "importante": false,
   "motivo": "O único item é um posicionamento científico da AHA sobre formatos de reabilitação cardíaca, sem mudança de conduta cobrada na prova."
+ },
+ "email": {
+  "status": "enviado",
+  "em": "2026-12-01T07:15:42-03:00",
+  "assunto": "📰 Radar do dia · 01/12: 1 novidade"
  }
 }
