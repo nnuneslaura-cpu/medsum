@@ -1,0 +1,29 @@
+{
+ "data": "2026-12-01",
+ "gerado_em": "2026-12-01T07:15:17-03:00",
+ "itens": [
+  {
+   "area": "Cardiologia",
+   "fonte": "AHA 2026",
+   "titulo": "Reabilitação cardíaca virtual, remota e híbrida: posicionamento científico da AHA",
+   "o_que_mudou": "Antes, o documento de referência da AHA (2019) falava em reabilitação cardíaca domiciliar. Agora, o novo posicionamento científico (Circulation, 30/11/2026) troca o termo por reabilitação virtual (vídeo em tempo real), remota (exercício feito sozinho, com troca de dados; ligação só por áudio entra aqui) e híbrida (mistura com sessões presenciais). Conclui que essas formas, feitas dentro de um programa com supervisão médica, são seguras, melhoram a capacidade funcional e a qualidade de vida de modo comparável à presencial e são superiores a não fazer reabilitação.",
+   "prova": "Reabilitação cardíaca não presencial, dentro de programa supervisionado, é alternativa segura e eficaz para quem não consegue frequentar o programa presencial, e qualquer reabilitação é melhor que nenhuma.",
+   "roteiro": "Seu paciente infartou e não consegue ir ao centro de reabilitação três vezes por semana. E agora? A American Heart Association acaba de publicar um posicionamento sobre reabilitação cardíaca virtual, remota e híbrida. O termo reabilitação domiciliar sai de cena. Virtual é com vídeo em tempo real. Remota é quando o paciente se exercita sozinho e manda os dados depois. Híbrida mistura sessões presenciais e a distância. A conclusão: dentro de um programa com supervisão médica, essas formas são seguras e melhoram a capacidade funcional e a qualidade de vida de forma parecida com a presencial. E todas são melhores do que não fazer reabilitação nenhuma. Na prova, lembre: reabilitação cardíaca é indicação depois do evento coronariano, e a versão a distância é alternativa válida para quem não consegue ir ao programa presencial. Toda segunda tem o Radar de Diretrizes, link na bio.",
+   "link": "https://doi.org/10.1161/CIR.0000000000001494"
+  }
+ ],
+ "fontes_conferidas": 32,
+ "fontes_que_nao_abriram": [
+  "Diário Oficial da União (erro 502 em 30/11 e 01/12; atos de 30/11 conferidos pela Legislação Diária do Conasems)",
+  "NICE (erro 403)",
+  "ACOG (erro 402)",
+  "NCCN (erro 403)",
+  "ESMO (páginas 404 / vazias)",
+  "EASL (erro 404)",
+  "Abertura parcial: SBEM (sbem.org.br erro 503; conferido em endocrino.org.br), ADA (Diabetes Care erro 403; newsroom abriu), AHA (ahajournals erro 403; conferido pelo Crossref e PubMed), ANVISA (listas de notícias e alertas com erro 404/401), FEBRASGO (lista de notícias não carregou; home abriu)"
+ ],
+ "blog": {
+  "importante": false,
+  "motivo": "O único item é um posicionamento científico da AHA sobre formatos de reabilitação cardíaca, sem mudança de conduta cobrada na prova."
+ }
+}
