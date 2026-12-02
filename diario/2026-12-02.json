@@ -1,0 +1,79 @@
+{
+ "data": "2026-12-02",
+ "gerado_em": "2026-12-02T07:15:11-03:00",
+ "itens": [
+  {
+   "area": "Infectologia / Preventiva",
+   "fonte": "Ministério da Saúde 2026",
+   "titulo": "Vacina HPV no SUS ampliada para pessoas vivendo com HIV/aids e usuários de PrEP com mais de 45 anos (Nota Técnica Conjunta nº 10/2026)",
+   "o_que_mudou": "Antes, a vacina HPV quadrivalente do SUS ia para pessoas vivendo com HIV/aids de 9 a 45 anos e para usuários de PrEP de 15 a 45 anos. Agora, a Nota Técnica Conjunta nº 10/2026 (DATHI/DPNI/SVSA, publicada em 01/12/2026) amplia para quem tem mais de 45 anos nesses dois grupos, se não foi vacinado ou tem esquema incompleto. O esquema é de 3 doses (0, 2 e 6 meses); PVHA precisam de indicação de profissional de saúde e usuários de PrEP, de indicação ou comprovante de uso da PrEP.",
+   "prova": "PVHA e usuários de PrEP recebem HPV quadrivalente em 3 doses (0, 2 e 6 meses), agora também acima de 45 anos, e a vacina não substitui o rastreamento do câncer de colo e das lesões precursoras.",
+   "roteiro": "Paciente de 50 anos vivendo com HIV pode tomar vacina de HPV no SUS? Até agora, não. A partir de uma nota técnica do Ministério da Saúde publicada em 1º de dezembro, pode. Antes, a vacina ia para pessoas com HIV de 9 a 45 anos e para usuários de PrEP de 15 a 45 anos. Agora o limite de 45 anos caiu para esses dois grupos, desde que a pessoa não tenha sido vacinada ou esteja com o esquema incompleto. A vacina é a quadrivalente, contra os tipos 6, 11, 16 e 18, em três doses: zero, dois e seis meses. Na prova, guarde três coisas: imunossuprimido faz três doses, não dose única; pessoa com HIV e usuário de PrEP agora vacinam sem teto de idade; e vacina não substitui rastreamento do câncer de colo. Toda segunda tem o Radar de Diretrizes, link na bio.",
+   "link": "https://www.gov.br/saude/pt-br/centrais-de-conteudo/publicacoes/notas-tecnicas/2026/nota-tecnica-conjunta-no-10-2026-dathi-dpni-svsa-ms.pdf/view"
+  },
+  {
+   "area": "Infectologia",
+   "fonte": "OPAS/OMS 2026",
+   "titulo": "Alerta epidemiológico: Enterobacterales produtoras de múltiplas carbapenemases na América Latina e no Caribe",
+   "o_que_mudou": "O alerta de 30/11/2026 atualiza o de 2021: a NDM cresceu a ponto de se equiparar à KPC em alguns países, a coprodução KPC + NDM se consolidou na Klebsiella pneumoniae e o Equador notificou, em outubro, uma K. pneumoniae XDR com três carbapenemases (KPC, NDM e OXA-181) e gene mcr-8 de resistência à colistina. A OPAS pede que a detecção de duas ou mais carbapenemases seja tratada como alto risco epidemiológico, com notificação imediata à CCIH e às autoridades, e reforça vigilância, controle de infecção e programas de uso racional de antimicrobianos.",
+   "prova": "Enterobacterales resistentes a carbapenêmicos são prioridade crítica da OMS; KPC é classe A, NDM é metalo-beta-lactamase (classe B) e OXA-48 é classe D, e a tripla coprodução deixa poucas opções, como aztreonam-avibactam ou cefiderocol.",
+   "roteiro": "Uma Klebsiella com três carbapenemases ao mesmo tempo já apareceu na América do Sul. A Organização Pan-Americana da Saúde publicou um alerta no dia 30 de novembro. O que mudou desde 2021: a NDM, que é uma metalo-beta-lactamase, cresceu e em alguns países já está no nível da KPC, e a combinação KPC mais NDM virou comum na Klebsiella pneumoniae. No Equador foi achada uma cepa com KPC, NDM e OXA-181, e ainda resistente à colistina. Com três enzimas, sobram pouquíssimas opções, como aztreonam-avibactam ou cefiderocol. Na prova, lembre a classificação: KPC é classe A, NDM é classe B, a metalo, e OXA-48 é classe D. E achou duas ou mais carbapenemases, é notificação imediata e medidas de controle de infecção. Toda segunda tem o Radar de Diretrizes, link na bio.",
+   "link": "https://www.paho.org/pt/documentos/alerta-epidemiologico-emergencia-enterobacterales-produtoras-multiplas-carbapenemases-na"
+  },
+  {
+   "area": "Pediatria",
+   "fonte": "SBP 2026",
+   "titulo": "Documento científico: Náuseas e Vômitos em Pediatria, atualização 2026",
+   "o_que_mudou": "A SBP publicou em 01/12/2026 a atualização 2026 do documento sobre náuseas e vômitos em pediatria, que substitui a versão anterior. A notícia destaca que essas queixas vão de quadros autolimitados à apresentação inicial de doenças graves. O texto completo fica na área de associados e não pôde ser conferido, então as mudanças específicas ainda precisam ser checadas no documento.",
+   "prova": "Vômito em criança exige reconhecer sinais de alarme (vômito bilioso, sangue, distensão, alteração neurológica, desidratação) que apontam causa grave e não gastroenterite simples.",
+   "roteiro": "Criança vomitando: quando é só uma virose e quando é a primeira pista de algo grave? A Sociedade Brasileira de Pediatria acaba de publicar a atualização 2026 do documento sobre náuseas e vômitos em pediatria. O próprio documento lembra que essa queixa vai desde quadros que passam sozinhos até a apresentação inicial de doenças graves. Na prova, o que separa um caso do outro são os sinais de alarme: vômito bilioso ou com sangue, distensão abdominal, alteração neurológica e desidratação. Viu isso, pense em causa cirúrgica, neurológica ou metabólica antes de fechar gastroenterite. Toda segunda tem o Radar de Diretrizes, link na bio.",
+   "link": "https://www.sbp.com.br/novo-documento-nauseas-e-vomitos-em-pediatria-atualizacao-2026/"
+  }
+ ],
+ "fontes_conferidas": 33,
+ "fontes_que_nao_abriram": [
+  "Diário Oficial da União (erro 502; atos de 01/12 conferidos pela Legislação Diária do Conasems; edição de 02/12 não conferida)",
+  "NICE (erro 403)",
+  "ACOG (erro 402)",
+  "NCCN (erro 403)",
+  "AAP (erro 403)",
+  "ESMO (página sem lista)",
+  "EASL (erro 404)",
+  "ACC (erro 404; AHA conferida)",
+  "Abertura parcial: CONITEC (listas de notícias e de consultas públicas não carregaram; conferida por busca e Brasil Participativo), ANVISA (lista de notícias e alertas não carregou), FEBRASGO (lista de notícias não carregou), SBP (texto do documento restrito a associados), ADA (Diabetes Care erro 403; newsroom abriu)"
+ ],
+ "blog": {
+  "importante": true,
+  "motivo": "Muda a indicação de vacina no SUS: PVHA e usuários de PrEP passam a receber HPV quadrivalente também acima de 45 anos.",
+  "post": {
+   "slug": "vacina-hpv-sus-hiv-prep-acima-de-45-anos",
+   "titulo": "SUS amplia vacina HPV para pessoas com HIV e usuários de PrEP acima de 45 anos",
+   "linha_fina": "Nota técnica do Ministério da Saúde retira o limite de 45 anos para pessoas vivendo com HIV/aids e usuários de PrEP não vacinados ou com esquema incompleto. O esquema é de três doses, nos meses 0, 2 e 6.",
+   "chapeu": "Infectologia",
+   "fonte": "Ministério da Saúde 2026",
+   "link_fonte": "https://www.gov.br/saude/pt-br/centrais-de-conteudo/publicacoes/notas-tecnicas/2026/nota-tecnica-conjunta-no-10-2026-dathi-dpni-svsa-ms.pdf/view",
+   "tema": "hiv-aids",
+   "doenca": "hiv-e-aids",
+   "secoes": [
+    {
+     "titulo": "O que mudou",
+     "texto": "O Ministério da Saúde ampliou a vacinação contra o HPV no SUS para **pessoas vivendo com HIV e/ou aids (PVHA)** e **pessoas em uso de PrEP** com **mais de 45 anos**. A medida está na Nota Técnica Conjunta nº 10/2026, assinada pelo DATHI, pelo DPNI e pela SVSA e publicada em 1º de dezembro de 2026.\n\nO público-alvo são PVHA e usuários de PrEP com mais de 45 anos na data de início da estratégia, que não foram vacinados contra o HPV ou estão com o esquema incompleto. A vacina usada é a **quadrivalente**, que protege contra os tipos 6, 11, 16 e 18."
+    },
+    {
+     "titulo": "Antes e agora",
+     "texto": "**Antes:** PVHA eram vacinadas dos 9 aos 45 anos. Usuários de PrEP, dos 15 aos 45 anos. Depois disso, não havia oferta no SUS.\n\n**Agora:** os dois grupos também podem ser vacinados acima dos 45 anos. O esquema é de **três doses, nos meses 0, 2 e 6**: a segunda dose dois meses após a primeira e a terceira seis meses após a primeira.\n\nPara PVHA, é necessária indicação por profissional de saúde. Para quem usa PrEP, vale a indicação profissional ou um comprovante de uso da PrEP, como a prescrição ou o cartão de seguimento. A vacina pode ser aplicada em serviços de atenção especializada em HIV, serviços de PrEP, CTA, UBS e na Rede de Imunobiológicos para Pessoas com Situações Especiais."
+    },
+    {
+     "titulo": "Por que a mudança",
+     "texto": "A nota lembra que PVHA têm maior risco de persistência do HPV, de infecção por vários tipos virais e de lesões precursoras e cânceres associados. Cita o ensaio ACTG A5298, com 575 adultos vivendo com HIV (mediana de 47 anos), em que a vacina quadrivalente foi segura e imunogênica.\n\nSegundo o documento, cerca de 494 mil pessoas vivendo com HIV no Brasil têm mais de 45 anos em 2026. Entre os usuários de PrEP, 20.691 tinham mais de 45 anos nos 12 meses analisados.\n\nA nota reforça que a vacinação **não substitui** o rastreamento dos cânceres relacionados ao HPV, o acompanhamento das lesões precursoras nem as outras medidas de prevenção de IST."
+    }
+   ],
+   "na_prova": [
+    "PVHA e usuários de PrEP fazem HPV quadrivalente em três doses (0, 2 e 6 meses), não em dose única.",
+    "Antes o limite era 45 anos (PVHA de 9 a 45, PrEP de 15 a 45); agora a vacina vai também para quem tem mais de 45 anos nesses grupos.",
+    "A quadrivalente cobre os tipos 6 e 11 (verrugas) e 16 e 18 (câncer).",
+    "Vacina não substitui o rastreamento do câncer de colo do útero nem o seguimento das lesões precursoras."
+   ]
+  }
+ }
+}
