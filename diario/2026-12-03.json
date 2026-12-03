@@ -51,5 +51,10 @@
  "blog": {
   "importante": false,
   "motivo": "A nota de febre amarela só renova as áreas prioritárias sem mudar vacina ou manejo, e a semaglutida para MASH do NICE ainda é rascunho final."
+ },
+ "email": {
+  "status": "enviado",
+  "em": "2026-12-03T07:14:17-03:00",
+  "assunto": "📰 Radar do dia · 03/12: 4 novidades"
  }
 }
