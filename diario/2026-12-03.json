@@ -1,0 +1,55 @@
+{
+ "data": "2026-12-03",
+ "gerado_em": "2026-12-03T07:13:35-03:00",
+ "itens": [
+  {
+   "area": "Infectologia / Preventiva",
+   "fonte": "Ministério da Saúde (SVSA) 2026",
+   "titulo": "Febre amarela 2026/2027: novas áreas prioritárias para vacinação e vigilância (Nota Técnica nº 87/2026)",
+   "o_que_mudou": "Antes valia a classificação de áreas do ciclo anterior. Agora a nota redefine os municípios prioritários para julho de 2026 a junho de 2027 em área afetada e áreas ampliadas de 1º, 2º e 3º nível, calculadas pela velocidade de dispersão do vírus (1,9 km/dia). Nas áreas afetadas e de 1º nível, a ordem é vacinar todos os não vacinados, incluindo pessoas com 60 anos ou mais, com atenção às contraindicações, e usar a definição de caso suspeito mais sensível (quadro tipo dengue).",
+   "prova": "Febril agudo, não vacinado e com exposição rural ou de mata nos 15 dias anteriores é caso suspeito de febre amarela, com notificação compulsória imediata (até 24 horas).",
+   "roteiro": "Se você está estudando febre amarela para a residência, presta atenção nisso. O Ministério da Saúde publicou a nota técnica que define as áreas prioritárias para o período de 2026 a 2027. Os municípios foram divididos em área afetada e áreas ampliadas de primeiro, segundo e terceiro nível, conforme a chance de o vírus chegar. Nessas áreas, a orientação é vacinar todo mundo que não é vacinado, com prioridade para homens de 20 a 59 anos e trabalhadores rurais, e vacinar também quem tem 60 anos ou mais, avaliando contraindicações. E na prova: paciente com febre aguda, sem vacina, que esteve em área rural ou de mata nos últimos 15 dias, é suspeito de febre amarela. A notificação é imediata, em até 24 horas. Toda segunda tem o Radar de Diretrizes, link na bio.",
+   "link": "https://www.gov.br/saude/pt-br/centrais-de-conteudo/publicacoes/notas-tecnicas/2026/nota-tecnica-no-87-2026.pdf"
+  },
+  {
+   "area": "Gastroenterologia / Hepatologia",
+   "fonte": "NICE 2026 (rascunho final)",
+   "titulo": "NICE recomenda semaglutida para MASH com fibrose moderada a avançada, sem cirrose",
+   "o_que_mudou": "Antes não havia medicamento recomendado para esteato-hepatite associada à disfunção metabólica (MASH); o cuidado era dieta, exercício e controle das comorbidades. Agora o NICE, em rascunho final de 03/12/2026, recomenda semaglutida semanal para adultos com MASH e fibrose moderada a avançada (F2 a F3), sem cirrose, com elegibilidade definida pela doença hepática e não pelo IMC. A recomendação definitiva ainda vai ser publicada.",
+   "prova": "Na doença hepática esteatótica, o estágio de fibrose é o que define prognóstico e tratamento; a base continua sendo perda de peso e controle metabólico.",
+   "roteiro": "Gordura no fígado acaba de ganhar um remédio no sistema de saúde inglês. O NICE, que avalia tecnologias no Reino Unido, recomendou em rascunho final a semaglutida semanal para adultos com esteato-hepatite associada à disfunção metabólica, a MASH, que já têm fibrose moderada a avançada, mas ainda sem cirrose. O critério é a gravidade do fígado, não o IMC. Antes, o tratamento era só mudança de estilo de vida e controle das comorbidades. Para a prova, lembre: o que define o prognóstico da doença hepática esteatótica é o estágio de fibrose, e a base do tratamento continua sendo perda de peso e controle metabólico. Isso ainda é rascunho final, e não muda o SUS por enquanto. Toda segunda tem o Radar de Diretrizes, link na bio.",
+   "link": "https://www.nice.org.uk/guidance/indevelopment/gid-ta11477"
+  },
+  {
+   "area": "Ginecologia e Obstetrícia",
+   "fonte": "FEBRASGO 2026",
+   "titulo": "Nota científica da FEBRASGO sobre o MenoMEC, critérios de elegibilidade para tratar sintomas vasomotores da menopausa",
+   "o_que_mudou": "O MenoMEC, ferramenta americana publicada em 2026, aplica à terapia hormonal e às terapias não hormonais da menopausa as 4 categorias de elegibilidade da OMS usadas em contracepção (1 sem restrição a 4 risco inaceitável). A FEBRASGO não adota a ferramenta como diretriz: aponta consenso baixo em vários temas e falta de graduação de evidência, e reforça que as categorias são apoio à decisão, com tratamento individualizado.",
+   "prova": "Escolha de via e indicação da terapia hormonal da menopausa depende do risco individual: a via transdérmica é preferida em quem tem maior risco tromboembólico, e câncer de mama é contraindicação clássica.",
+   "roteiro": "Você conhece os critérios de elegibilidade da OMS para contracepção? Agora alguém aplicou essa mesma lógica à menopausa. É o MenoMEC, uma ferramenta americana que classifica a terapia hormonal e as opções não hormonais em quatro categorias, de sem restrição até risco inaceitável. A FEBRASGO publicou uma nota científica dizendo que a ferramenta pode ajudar, mas não substitui as diretrizes: o consenso dos especialistas foi baixo em vários temas e não há graduação de evidência. Para a prova, o raciocínio continua o mesmo: a decisão é individual, a via transdérmica é a preferida em quem tem maior risco de trombose, e câncer de mama é contraindicação clássica. Toda segunda tem o Radar de Diretrizes, link na bio.",
+   "link": "https://www.febrasgo.org.br/noticia/nota-cientifica-menomec-ferramenta-cria-criterios-de-elegibilidade-para-tratamentos-dos-sintomas-vasomotores-da-menopausa-2/"
+  },
+  {
+   "area": "Medicina de Família / Saúde Mental",
+   "fonte": "NICE 2026 (consulta pública)",
+   "titulo": "Consulta pública: NICE atualiza a diretriz de violência doméstica (batch 1)",
+   "o_que_mudou": "A diretriz de 2014 (PH50) está sendo atualizada; o rascunho fica em consulta pública de 01/12 a 15/12/2026. Ele não recomenda perguntar a todos de rotina, e sim considerar perguntar quando houver indicadores, sempre em ambiente privado, sem acompanhante que possa influenciar a resposta, e com canal seguro na teleconsulta. Crianças expostas à violência doméstica passam a ser reconhecidas como vítimas por direito próprio.",
+   "prova": "Suspeita de violência doméstica: abordar a pessoa sozinha, em ambiente privado, e não deixar de perguntar por suposições sobre idade, sexo ou orientação sexual.",
+   "roteiro": "Sabe aquela questão de violência doméstica em que a paciente chega com o companheiro? O NICE abriu consulta pública para atualizar a diretriz inglesa sobre o tema. A proposta é criar oportunidades seguras para a pessoa falar: perguntar quando houver sinais, sempre a sós, sem ninguém por perto que possa influenciar a resposta, e na teleconsulta checar se a pessoa está sozinha. O texto também diz que crianças expostas à violência são vítimas por direito próprio. Na prova, a conduta correta é conversar com a paciente sozinha, em ambiente privado, e não deixar de perguntar por preconceito sobre idade, sexo ou orientação. Por enquanto é consulta pública, aberta até 15 de dezembro. Toda segunda tem o Radar de Diretrizes, link na bio.",
+   "link": "https://www.nice.org.uk/guidance/indevelopment/gid-ng10449"
+  }
+ ],
+ "fontes_conferidas": 37,
+ "fontes_que_nao_abriram": [
+  "Diário Oficial da União (erro 502 em 01, 02 e 03/12; atos de 01 e 02/12 conferidos pela Legislação Diária do Conasems; edição de 03/12 do Conasems com erro 500)",
+  "ACOG (erro 402)",
+  "NCCN (erro 403)",
+  "SBPT (página de notícias redirecionou para imagem; home e consensos abriram)",
+  "SBEM (sbem.org.br erro 503; conferido em endocrino.org.br)",
+  "Abertura parcial: CONITEC (listas de notícias e PCDT não carregaram; consultas vigentes abriram), ANVISA (notícias vazias, alertas erro 401), NICE (403 no WebFetch; notícias abertas por outro meio), ADA (Diabetes Care erro 403; newsroom abriu), AHA (ahajournals erro 403; newsroom abriu), FEBRASGO (lista de notícias não carregou; position statements abriu), AAP, ESMO, EASL, USPSTF, IDSA (listas sem itens ou datas)"
+ ],
+ "blog": {
+  "importante": false,
+  "motivo": "A nota de febre amarela só renova as áreas prioritárias sem mudar vacina ou manejo, e a semaglutida para MASH do NICE ainda é rascunho final."
+ }
+}
