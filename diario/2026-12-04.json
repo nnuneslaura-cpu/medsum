@@ -1,0 +1,36 @@
+{
+ "data": "2026-12-04",
+ "gerado_em": "2026-12-04T07:14:12-03:00",
+ "itens": [
+  {
+   "area": "Pediatria (Neonatologia)",
+   "fonte": "SBP 2026",
+   "titulo": "Imunoterapia com leite humano: administração orofaríngea de colostro ou leite da própria mãe no recém-nascido pré-termo",
+   "o_que_mudou": "A SBP publicou em 03/12 um documento sobre a colostroterapia no prematuro. A prática consiste em aplicar pequenos volumes do leite da própria mãe direto na mucosa da boca e da orofaringe do bebê, sem finalidade nutricional e mesmo quando ele ainda não consegue deglutir. Antes era uma prática dispersa entre serviços; agora a sociedade tem um documento próprio sobre o tema.",
+   "prova": "Colostroterapia orofaríngea é imunoterapia, não nutrição: pode ser feita no pré-termo em dieta zero ou sem capacidade de deglutir.",
+   "roteiro": "Prematuro em dieta zero pode receber leite materno? Pode, e a Sociedade Brasileira de Pediatria acabou de publicar um documento sobre isso. É a colostroterapia, ou administração orofaríngea de colostro. Funciona assim: pequenos volumes do leite da própria mãe são aplicados direto na mucosa da boca e da orofaringe do recém-nascido pré-termo. O objetivo não é alimentar, é imunológico. Por isso pode ser feito mesmo quando o bebê ainda não consegue deglutir. Na prova, guarde a pegadinha: colostroterapia não é dieta. É imunoterapia com leite humano, e dieta zero não impede. Toda segunda tem o Radar de Diretrizes, link na bio.",
+   "link": "https://www.sbp.com.br/imunoterapia-com-leite-humano-administracao-orofaringea-de-colostro-leite-da-propria-mae-no-recem-nascido-pre-termo/"
+  },
+  {
+   "area": "Oncologia (Clínica Médica)",
+   "fonte": "Ministério da Saúde (SCTIE) 2026",
+   "titulo": "Pazopanibe passa a ser distribuído pelo AF-Onco para carcinoma renal de células claras metastático (Nota Técnica nº 89/2026)",
+   "o_que_mudou": "A nota técnica publicada em 03/12 orienta como estados e serviços pedem o pazopanibe pelo novo Componente da Assistência Farmacêutica em Oncologia (AF-Onco), com cadastro dos pacientes no SisPAF. A indicação é a primeira linha do carcinoma renal de células claras metastático ou irressecável. A nota reforça o PCDT de outubro de 2026: sunitinibe é o preferencial e pazopanibe é a alternativa.",
+   "prova": "No PCDT do SUS para carcinoma renal de células claras metastático, a primeira linha preferencial é o sunitinibe, com pazopanibe como alternativa.",
+   "roteiro": "Qual é a primeira linha do câncer de rim metastático no SUS? O Ministério da Saúde publicou uma nota técnica que organiza a entrega do pazopanibe pelo novo componente de assistência farmacêutica em oncologia. A indicação é o carcinoma renal de células claras metastático ou irressecável, em primeira linha. E a própria nota lembra o que diz o protocolo do SUS: o tratamento preferencial é o sunitinibe, e o pazopanibe é a alternativa. Os dois são inibidores de tirosina quinase. Na prova, se perguntarem a primeira linha do carcinoma renal de células claras metastático pelo PCDT, a resposta é sunitinibe, com pazopanibe como opção. Toda segunda tem o Radar de Diretrizes, link na bio.",
+   "link": "https://www.gov.br/saude/pt-br/centrais-de-conteudo/publicacoes/notas-tecnicas/2026/nota-tecnica-no-89-2026.pdf/view"
+  }
+ ],
+ "fontes_conferidas": 35,
+ "fontes_que_nao_abriram": [
+  "Diário Oficial da União (erro 502; atos de 03/12 conferidos pela Legislação Diária do Conasems; edições de 02 e 04/12 não conferidas)",
+  "ACOG (erro 402)",
+  "NCCN (erro 403)",
+  "EASL (erro 404)",
+  "Abertura parcial: CONITEC (listas de notícias e de PCDT sem itens novos; consultas vigentes abriram), ANVISA (notícias e alertas não carregaram), NICE (erro 403; conferido por busca), FEBRASGO (lista de notícias não carregou), SBP (documento restrito a associados; notícia abriu), OPAS (página de notícias 404; home abriu), ESMO, IDSA, AAP, AMIB (listas sem itens ou datas)"
+ ],
+ "blog": {
+  "importante": false,
+  "motivo": "Nenhum item muda conduta de forma confirmada: o documento da SBP tem texto restrito e a nota do pazopanibe só operacionaliza o PCDT já vigente."
+ }
+}
