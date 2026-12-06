@@ -1,0 +1,27 @@
+{
+  "edicao": 9,
+  "id_banco": "psu-mg-2024-q22",
+  "banca": "PSU-MG 2024, R1 Objetiva, questão 22",
+  "pergunta_resumo": "Mulher de 37 anos vivendo com HIV, com CD4 acima de 1.000 e carga viral indetectável, que tomou 2 doses da vacina HPV quadrivalente: qual é a orientação correta?",
+  "enunciado": "Paciente de 37 anos, nulípara, comparece para atendimento ginecológico de rotina. Faz uso de DIU T de cobre 380A como contraceptivo. Vive com HIV, em tratamento com terapia antirretroviral de alta atividade, com carga viral indetectável e CD4 > 1.000 células/mm³. Solicita orientações sobre vacina contra HPV. Já fez uso de duas doses da vacina quadrivalente contra HPV, na unidade básica de saúde, sendo a segunda dose há um ano. A orientação CORRETA a ser dada à paciente é:",
+  "alternativas": {
+    "A": "Deve ser aplicada dose de reforço cinco anos após a segunda dose administrada.",
+    "B": "O esquema vacinal está incompleto e deve ser administrada mais uma dose.",
+    "C": "O esquema vacinal está incompleto e deve ser orientada a reiniciar o esquema.",
+    "D": "São preconizadas somente duas doses da vacina e, por isso, ela não deve se preocupar."
+  },
+  "gabarito": "B",
+  "gabarito_texto": "O esquema está incompleto: falta a terceira dose, que deve ser aplicada agora.",
+  "comentario": "O gabarito continua B. Pessoas vivendo com HIV recebem a vacina HPV quadrivalente em 3 doses (0, 2 e 6 meses), independentemente de CD4 ou carga viral; o esquema reduzido vale para imunocompetentes. Esta paciente tem 37 anos e tomou só 2 doses, então falta a terceira. Esquema interrompido não se reinicia: completa-se com a dose que falta, mesmo com intervalo maior. É o tema do Radar #9: a Nota Técnica Conjunta nº 10/2026 (DATHI/DPNI/SVSA/MS, publicada em 01/12/2026) manteve o esquema de 3 doses (0, 2 e 6 meses) e ampliou a oferta no SUS para pessoas vivendo com HIV/aids e usuárias de PrEP com mais de 45 anos, não vacinadas ou com esquema incompleto. Para PVHA é preciso indicação de profissional de saúde. A vacina não substitui o rastreamento do câncer de colo do útero.",
+  "por_que_nao": {
+    "A": "Não existe dose de reforço da vacina HPV: a conduta é completar o esquema de 3 doses.",
+    "C": "As doses já aplicadas são válidas. Esquema interrompido não se reinicia, só se completa.",
+    "D": "Duas doses (ou dose única) valem para imunocompetentes. Em pessoa vivendo com HIV o esquema é de 3 doses."
+  },
+  "bonus_pergunta": "Pela Nota Técnica Conjunta nº 10/2026, um homem de 50 anos que vive com HIV e nunca tomou a vacina HPV pode recebê-la no SUS? Em que meses?",
+  "bonus": "Sim. A nota amplia a vacinação para PVHA e usuários de PrEP com mais de 45 anos, não vacinados ou com esquema incompleto, com a vacina quadrivalente em 3 doses (meses 0, 2 e 6). Para PVHA é necessária indicação de profissional de saúde. A vacina não substitui o rastreamento dos cânceres relacionados ao HPV.",
+  "fonte": "Nota Técnica Conjunta nº 10/2026-DATHI/DPNI/SVSA/MS (Ministério da Saúde, 01/12/2026) · https://www.gov.br/saude/pt-br/centrais-de-conteudo/publicacoes/notas-tecnicas/2026/nota-tecnica-conjunta-no-10-2026-dathi-dpni-svsa-ms.pdf/view",
+  "tema": "Imunização e prevenção (adulto)",
+  "subtema": "Vacina HPV em pessoa vivendo com HIV",
+  "origem": "Oficial"
+}
