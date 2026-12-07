@@ -1,0 +1,55 @@
+{
+  "data": "2026-12-07",
+  "gerado_em": "2026-12-07T07:17:02-03:00",
+  "itens": [
+    {
+      "area": "Oncologia (Pneumologia)",
+      "fonte": "CONITEC 2026",
+      "titulo": "PCDT do Câncer de Pulmão recebe recomendação final de aprovação na Conitec",
+      "o_que_mudou": "Na 158ª reunião, em 04/12, o Comitê de PCDT da Conitec deu recomendação final de aprovação ao novo PCDT do Câncer de Pulmão, que substitui as Diretrizes Diagnósticas e Terapêuticas de 2014. O texto troca o crizotinibe pelo brigatinibe na primeira linha do CPCNP ALK+, inclui durvalumabe na consolidação do estágio III irressecável após quimiorradioterapia com platina, rt-PCR para EGFR, EBUS/EUS para estadiar o mediastino e amplia o PET-CT para o câncer de pequenas células. Ainda falta a portaria no Diário Oficial para entrar em vigor.",
+      "prova": "CPCNP estágio III irressecável sem progressão após quimiorradioterapia com platina: consolidação com durvalumabe; ALK+ avançado em primeira linha no SUS: brigatinibe.",
+      "roteiro": "O protocolo de câncer de pulmão do SUS tinha doze anos e acabou de ser aprovado em versão nova. Na sexta, dia 4, a Conitec deu a recomendação final para o novo PCDT, que substitui as diretrizes de 2014. O que entra: brigatinibe na primeira linha do câncer de pulmão não pequenas células com ALK, no lugar do crizotinibe. Durvalumabe como consolidação no estágio III irressecável que não progrediu depois da quimiorradioterapia com platina. Teste de EGFR por PCR em tempo real, ecobroncoscopia e ecoendoscopia para estadiar o mediastino, e PET-CT ampliado para o pequenas células. Na prova, guarde: estágio III irressecável, depois da quimiorradio, consolida com durvalumabe. Ainda falta a portaria para valer. Toda segunda tem o Radar de Diretrizes, link na bio.",
+      "link": "https://www.gov.br/conitec/pt-br/midias/reuniao_conitec/2026/pauta-158a-posreuniao_pcdt.pdf/@@display-file/file"
+    },
+    {
+      "area": "Ginecologia e Obstetrícia (Endocrinologia)",
+      "fonte": "CONITEC 2026 (consulta pública nº 112)",
+      "titulo": "Consulta pública: atualização do PCDT da Síndrome dos Ovários Policísticos",
+      "o_que_mudou": "Publicada no DOU de 04/12, a consulta recebe contribuições de 07 a 28/12. A proposta mantém o diagnóstico pelo Consenso de Rotterdam (2 de 3 critérios), não recomenda o hormônio antimülleriano como critério e, em adolescentes, exige ciclos irregulares mais hiperandrogenismo, sem ultrassonografia. O anticoncepcional hormonal combinado segue como primeira escolha, com doses baixas de etinilestradiol; a combinação de etinilestradiol em dose alta com ciproterona deixa de ser primeira escolha e a metformina é indicada para IMC ≥ 25.",
+      "prova": "SOP na adolescente: precisa de ciclos irregulares e hiperandrogenismo; ultrassom e AMH não entram no diagnóstico.",
+      "roteiro": "Ultrassom para diagnosticar SOP na adolescente? O Ministério da Saúde diz que não. A Conitec abriu consulta pública da atualização do protocolo de síndrome dos ovários policísticos. Na adulta, continua o Consenso de Rotterdam: dois de três critérios, oligomenorreia, hiperandrogenismo e morfologia policística no ultrassom. O hormônio antimülleriano não entra como critério. Na adolescente, precisa dos dois primeiros juntos, ciclo irregular e hiperandrogenismo, sem ultrassom. No tratamento, anticoncepcional combinado é a primeira escolha, de preferência com dose baixa de etinilestradiol, e a metformina fica para quem tem IMC de 25 ou mais. Na prova: adolescente com SOP não precisa de ultrassom. Ainda é consulta pública. Toda segunda tem o Radar de Diretrizes, link na bio.",
+      "link": "https://www.gov.br/conitec/pt-br/midias/consultas/relatorios/2026/relatorio-preliminar-pcdt-sindrome-dos-ovarios-cp-112.pdf/@@display-file/file"
+    },
+    {
+      "area": "Hematologia (Clínica Médica)",
+      "fonte": "CONITEC 2026 (consulta pública nº 111)",
+      "titulo": "Consulta pública: Protocolo de Uso do trióxido de arsênio em primeira linha na leucemia promielocítica aguda de risco baixo a intermediário",
+      "o_que_mudou": "Publicada no DOU de 04/12, com contribuições de 07 a 28/12. O trióxido de arsênio já tinha sido incorporado em 2025; agora o protocolo define o uso: arsênio associado à tretinoína (ATRA) na indução e na consolidação de adultos com LPA de risco baixo a intermediário, definida por leucócitos ≤ 10 x 10⁹/L ao diagnóstico. O texto reforça iniciar ATRA já na suspeita e vigiar coagulopatia e síndrome de diferenciação.",
+      "prova": "LPA de risco baixo a intermediário (leucócitos ≤ 10.000/mm³): ATRA + trióxido de arsênio, sem quimioterapia; iniciar ATRA já na suspeita.",
+      "roteiro": "Leucemia que se trata sem quimioterapia: é a promielocítica aguda, e o SUS acaba de abrir consulta pública do protocolo de uso do trióxido de arsênio. O protocolo vale para adultos com LPA de risco baixo a intermediário, ou seja, leucócitos até 10 mil ao diagnóstico. O esquema é trióxido de arsênio junto com tretinoína, o ATRA, na indução e na consolidação. E o texto lembra: na suspeita de LPA, começa o ATRA antes mesmo da confirmação molecular, por causa da coagulopatia. Na prova: leucócitos até 10 mil, ATRA mais arsênio. Fique de olho também na síndrome de diferenciação. Ainda é consulta pública. Toda segunda tem o Radar de Diretrizes, link na bio.",
+      "link": "https://www.gov.br/conitec/pt-br/midias/consultas/relatorios/2026/relatorio-preliminar-protocolo-de-uso-trioxido-de-arsenio-cp-111.pdf/@@display-file/file"
+    },
+    {
+      "area": "Ginecologia e Obstetrícia / Infectologia",
+      "fonte": "CONITEC 2026 (vai a consulta pública)",
+      "titulo": "Conitec aprova enviar a consulta pública as Diretrizes Brasileiras de pré-eclâmpsia e eclâmpsia e a atualização do PCDT de PEP",
+      "o_que_mudou": "Na mesma reunião de 04/12, o Comitê de PCDT recomendou, com parecer favorável, enviar a consulta pública as novas Diretrizes Brasileiras para prevenção e tratamento da pré-eclâmpsia e eclâmpsia e a atualização do PCDT de Profilaxia Pós-Exposição (PEP) ao HIV, IST e hepatites virais. Também foram para consulta o PCDT do hipopituitarismo e as diretrizes de craniossinostose. Os textos ainda não foram divulgados; as consultas devem abrir nas próximas semanas.",
+      "prova": "Ainda não muda nada: até a publicação, vale o que já é cobrado (AAS e cálcio na prevenção da pré-eclâmpsia, sulfato de magnésio na eclâmpsia, PEP em até 72 horas).",
+      "roteiro": "Pré-eclâmpsia vai ganhar diretriz brasileira nova, e a PEP do HIV vai ser atualizada. Na sexta, a Conitec aprovou mandar os dois textos para consulta pública: as Diretrizes Brasileiras de prevenção e tratamento da pré-eclâmpsia e eclâmpsia, e o protocolo de profilaxia pós-exposição ao HIV, IST e hepatites virais. O conteúdo ainda não saiu, então por enquanto nada muda. Para a prova de hoje, continua valendo: AAS e cálcio na prevenção da pré-eclâmpsia, sulfato de magnésio na eclâmpsia e PEP iniciada em até 72 horas. Quando a consulta abrir, eu conto aqui o que mudou. Toda segunda tem o Radar de Diretrizes, link na bio.",
+      "link": "https://www.gov.br/conitec/pt-br/midias/reuniao_conitec/2026/pauta-158a-posreuniao_pcdt.pdf/@@display-file/file"
+    }
+  ],
+  "fontes_conferidas": 33,
+  "fontes_que_nao_abriram": [
+    "ANVISA (notícias e alertas não carregaram)",
+    "NICE (erro 403; conferido só por busca)",
+    "ACOG (erro 402)",
+    "AAP (erro 403 em publications.aap.org)",
+    "NCCN (erro 403)",
+    "Abertura parcial: CONITEC (lista de notícias vazia; consultas vigentes e pautas da 158ª reunião abriram), Diário Oficial da União (atos de 04/12 conferidos pela Legislação Diária do Conasems e pelo texto da CP 112), AHA (newsroom abriu; Circulation erro 403), ADA (newsroom e Standards abriram; diabetesjournals erro 403), GOLD (home bloqueada; notícias abriram), ESMO e IDSA (listas sem itens ou datas), OMS (filtro de notícias com erro)"
+  ],
+  "blog": {
+    "importante": false,
+    "motivo": "O PCDT do câncer de pulmão só recebeu a recomendação final da Conitec e ainda aguarda portaria, e os demais itens são consultas públicas."
+  }
+}
