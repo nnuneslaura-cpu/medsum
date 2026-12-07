@@ -51,5 +51,10 @@
   "blog": {
     "importante": false,
     "motivo": "O PCDT do câncer de pulmão só recebeu a recomendação final da Conitec e ainda aguarda portaria, e os demais itens são consultas públicas."
+  },
+  "email": {
+    "status": "enviado",
+    "em": "2026-12-07T07:18:03-03:00",
+    "assunto": "📰 Radar do dia · 07/12: 4 novidade(s)"
   }
 }
