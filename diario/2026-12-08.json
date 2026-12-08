@@ -26,5 +26,10 @@
  "blog": {
   "importante": false,
   "motivo": "O único item do dia é uma consulta pública com recomendação preliminar, sem mudança de conduta em vigor."
+ },
+ "email": {
+  "status": "enviado",
+  "em": "2026-12-08T07:13:15-03:00",
+  "assunto": "📰 Radar do dia · 08/12: 1 novidade"
  }
 }
