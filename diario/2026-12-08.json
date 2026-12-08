@@ -1,0 +1,30 @@
+{
+ "data": "2026-12-08",
+ "gerado_em": "2026-12-08T07:12:51-03:00",
+ "itens": [
+  {
+   "area": "Oncologia",
+   "fonte": "CONITEC 2026 (consulta pública nº 113)",
+   "titulo": "Consulta pública: trastuzumabe deruxtecana no câncer de mama HER2 de baixa expressão metastático, com recomendação preliminar de não incorporar",
+   "o_que_mudou": "Hoje o SUS não oferece trastuzumabe deruxtecana para o câncer de mama HER2 de baixa expressão. A Conitec abriu a consulta pública nº 113 (07/12 a 28/12/2026) com recomendação preliminar desfavorável à incorporação para adultas com câncer de mama HER2-low (IHC 1+ ou IHC 2+ com ISH negativo), metastático ou irressecável, que já receberam uma terapia sistêmica. O motivo foi a inviabilidade econômica (custo-efetividade e impacto no orçamento), apesar dos ganhos em sobrevida global e sobrevida livre de progressão. É consulta pública: nada mudou ainda na prática.",
+   "prova": "HER2 de baixa expressão é IHC 1+ ou IHC 2+ com ISH negativo, diferente do HER2-positivo (IHC 3+ ou IHC 2+ com ISH positivo).",
+   "roteiro": "Você sabe o que é câncer de mama HER2 de baixa expressão? Essa semana a Conitec abriu uma consulta pública sobre isso. O tema é o trastuzumabe deruxtecana, um anticorpo conjugado a quimioterapia, para mulheres com câncer de mama metastático HER2-low que já fizeram uma terapia sistêmica. A recomendação preliminar foi de não incorporar ao SUS, por causa do custo, mesmo com ganho de sobrevida nos estudos. E por que isso importa na prova? Porque a banca adora a classificação do HER2. HER2-low é imuno-histoquímica 1+, ou 2+ com ISH negativo. HER2-positivo é 3+, ou 2+ com ISH positivo. Grave essa diferença. A consulta fica aberta até 28 de dezembro. Toda segunda tem o Radar de Diretrizes, link na bio.",
+   "link": "https://www.gov.br/conitec/pt-br/midias/consultas/relatorios/2026/relatorio-preliminar-trastuzumabe-deruxtecana-terapia-sistemica-cp-113.pdf/@@display-file/file"
+  }
+ ],
+ "fontes_conferidas": 32,
+ "fontes_que_nao_abriram": [
+  "Diário Oficial da União (erro 502; edições de 07 e 08/12 também não abriram pela Legislação Diária do Conasems, erro 500)",
+  "ANVISA (notícias e alertas não carregaram)",
+  "FEBRASGO (lista de notícias não carregou)",
+  "NICE (erro 403; conferido só por busca)",
+  "ACOG (erro 402)",
+  "NCCN (erro 403)",
+  "EASL (erro 404)",
+  "Abertura parcial: CONITEC (lista de notícias vazia; consultas vigentes e relatório da CP 113 abriram), ESMO e AAP (páginas sem itens), USPSTF e IDSA (listas sem datas; IDSA conferida pelo periódico Clinical Infectious Diseases)"
+ ],
+ "blog": {
+  "importante": false,
+  "motivo": "O único item do dia é uma consulta pública com recomendação preliminar, sem mudança de conduta em vigor."
+ }
+}
