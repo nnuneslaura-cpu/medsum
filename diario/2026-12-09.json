@@ -22,5 +22,10 @@
  "blog": {
   "importante": false,
   "motivo": "Não houve diretriz nova ou atualizada confirmada em fonte oficial nas últimas 48 horas."
+ },
+ "email": {
+  "status": "enviado",
+  "em": "2026-12-09T07:12:44-03:00",
+  "assunto": "📰 Radar do dia · 09/12: nada novo"
  }
 }
