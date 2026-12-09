@@ -1,0 +1,26 @@
+{
+ "data": "2026-12-09",
+ "gerado_em": "2026-12-09T07:12:28-03:00",
+ "itens": [],
+ "fontes_conferidas": 27,
+ "fontes_que_nao_abriram": [
+  "Diário Oficial da União (erro 502 na leitura do jornal, na busca e no link direto da edição extra de 07/12)",
+  "ANVISA (lista de notícias não carregou)",
+  "OPAS (erro 404)",
+  "NICE (erro 403)",
+  "ACOG (erro 402)",
+  "AAP (lista de notícias não carregou)",
+  "NCCN (erro 403)",
+  "ESMO (erro 404 e página sem lista)",
+  "GOLD (página de verificação, sem conteúdo)",
+  "SBEM (erro 503)",
+  "FEBRASGO (lista de notícias não carregou)",
+  "SBH (erro 404)",
+  "SBI (notícias sem data)",
+  "Abertura parcial: CONITEC (lista de notícias vazia; consultas vigentes abriram, sem consulta nova desde 07/12), CDC (newsroom sem datas; MMWR abriu), USPSTF (lista só com anos), IDSA (lista só com anos), SBD diabetes e AMIB (notícias sem data), CBC (lista vazia)"
+ ],
+ "blog": {
+  "importante": false,
+  "motivo": "Não houve diretriz nova ou atualizada confirmada em fonte oficial nas últimas 48 horas."
+ }
+}
