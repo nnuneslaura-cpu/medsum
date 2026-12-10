@@ -50,5 +50,10 @@
  "blog": {
   "importante": false,
   "motivo": "As notas técnicas do dia organizam serviço ou reforçam regras que já existiam, e o PCR multiplex na sepse só tem recomendação final da Conitec, ainda sem portaria."
+ },
+ "email": {
+  "status": "enviado",
+  "em": "2026-12-10T07:13:55-03:00",
+  "assunto": "📰 Radar do dia · 10/12: 4 novidade(s)"
  }
 }
