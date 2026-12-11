@@ -1,0 +1,59 @@
+{
+ "data": "2026-12-11",
+ "gerado_em": "2026-12-11T07:13:10-03:00",
+ "itens": [
+  {
+   "area": "Cardiologia (Preventiva)",
+   "fonte": "ACC/AHA 2026",
+   "titulo": "Diretriz 2026 ACC/AHA de Prevenção Primária da Doença Cardiovascular (substitui a de 2019)",
+   "o_que_mudou": "A ACC e a AHA publicaram em 10/12 a nova diretriz de prevenção primária, que substitui a de 2019. Agora o risco é estimado pela equação PREVENT em 10 e 30 anos, somada a fatores que aumentam o risco e, quando indicado, ao escore de cálcio coronariano; pela primeira vez há orientação dedicada a crianças e adolescentes e aos maiores de 75 anos, com decisão compartilhada. O álcool deixa de ser visto como hábito saudável para o coração, a terapia hormonal da menopausa não é recomendada só para prevenção cardiovascular e a aspirina segue restrita a adultos selecionados.",
+   "prova": "Na prevenção primária, o risco cardiovascular passa a ser estimado pela equação PREVENT (10 e 30 anos), e a terapia hormonal da menopausa não deve ser usada apenas para prevenir doença cardiovascular.",
+   "roteiro": "Saiu a nova diretriz americana de prevenção cardiovascular, e ela aposenta a de 2019. A ACC e a AHA publicaram ontem a diretriz de prevenção primária. O risco agora é calculado pela equação PREVENT, em dez e em trinta anos, e o escore de cálcio coronariano entra quando houver dúvida. Pela primeira vez, a diretriz tem um capítulo só para crianças e adolescentes, e outro para quem tem mais de setenta e cinco anos, com decisão compartilhada. Três recados fortes: álcool não é hábito saudável para o coração, reposição hormonal da menopausa não serve só para prevenir infarto, e aspirina continua só para pacientes selecionados. Na prova, lembre: PREVENT para estimar risco, e história de pré-eclâmpsia ou diabetes gestacional entra na avaliação de toda mulher. Toda segunda tem o Radar de Diretrizes, link na bio.",
+   "link": "https://newsroom.heart.org/news/updated-accaha-guideline-emphasizes-primary-prevention-of-heart-disease-stroke-across-the-life-course"
+  }
+ ],
+ "fontes_conferidas": 46,
+ "fontes_que_nao_abriram": [
+  "SBEM (erro 503)",
+  "NICE (erro 403)",
+  "ACOG (erro 402)",
+  "NCCN (erro 403)",
+  "GOLD (página anti-robô)",
+  "Diário Oficial da União (in.gov.br erro 502; edições de 09 e 10/12 conferidas pela Legislação Diária do Conasems, a de 11/12 deu erro 500)",
+  "Abertura parcial: CONITEC (lista de notícias vazia; consultas vigentes abriram), ANVISA (notícias não carregaram), AHA/ACC (revistas erro 403; sala de imprensa da AHA abriu), ADA (revista erro 403), SBP (documento de 10/12 restrito a sócios), FEBRASGO (lista vazia), AMIB e SBD (notícias sem data), Jornal Brasileiro de Pneumologia, AAP, USPSTF, ESMO e EASL (listas sem datas ou erro 404)"
+ ],
+ "blog": {
+  "importante": true,
+  "motivo": "A prevenção primária passa a estimar risco pela equação PREVENT em 10 e 30 anos e deixa de indicar terapia hormonal só para prevenção cardiovascular.",
+  "post": {
+   "slug": "acc-aha-2026-prevencao-primaria-cardiovascular-prevent",
+   "titulo": "Nova diretriz ACC/AHA 2026 de prevenção cardiovascular adota PREVENT e substitui a de 2019",
+   "linha_fina": "Risco passa a ser estimado em 10 e 30 anos pela equação PREVENT, álcool deixa de ser visto como saudável e terapia hormonal não serve só para prevenção. Crianças e maiores de 75 anos ganham orientação própria.",
+   "chapeu": "Cardiologia",
+   "fonte": "ACC/AHA 2026",
+   "link_fonte": "https://newsroom.heart.org/news/updated-accaha-guideline-emphasizes-primary-prevention-of-heart-disease-stroke-across-the-life-course",
+   "tema": "dislipidemias",
+   "doenca": "dislipidemia",
+   "secoes": [
+    {
+     "titulo": "O que mudou",
+     "texto": "O American College of Cardiology (ACC) e a American Heart Association (AHA) publicaram em 10 de dezembro de 2026 a nova diretriz de **prevenção primária da doença cardiovascular**. Ela substitui a diretriz de 2019.\n\nA estimativa de risco passa a usar a **equação PREVENT**, que calcula o risco de eventos cardiovasculares em **10 e 30 anos**. O resultado é somado a fatores que aumentam o risco, como história familiar de doença cardiovascular precoce e doenças autoimunes ou inflamatórias crônicas (lúpus, artrite reumatoide, doença inflamatória intestinal). Quando a decisão fica em dúvida, a diretriz cita a busca de aterosclerose subclínica, por exemplo com o **escore de cálcio coronariano**."
+    },
+    {
+     "titulo": "Antes e agora",
+     "texto": "**Álcool:** antes era comum ouvir que pouco álcool fazia bem ao coração. Agora a diretriz diz que beber não deve ser visto como hábito saudável, porque mesmo pequenas quantidades podem elevar a pressão arterial.\n\n**Terapia hormonal da menopausa:** não é recomendada apenas para prevenir doença cardíaca ou AVC. Pode ser usada para tratar sintomas da menopausa.\n\n**Aspirina:** nada muda em relação a 2019. O uso segue seletivo, em adultos escolhidos, sem doença cardiovascular conhecida.\n\n**Maconha:** pela primeira vez, a diretriz considera razoável evitar o uso frequente ou regular para reduzir o risco cardiovascular."
+    },
+    {
+     "titulo": "O que mais entrou",
+     "texto": "É a primeira diretriz da ACC/AHA com orientação dedicada a **crianças e adolescentes**, com avaliação precoce de risco, rastreamento de fatores de risco e recomendações de estilo de vida por faixa etária. Para quem tem **mais de 75 anos**, a decisão passa a ser compartilhada, levando em conta fragilidade, expectativa de vida e riscos concorrentes.\n\nPara todos os adultos, a diretriz pede a **história reprodutiva e obstétrica**, com pré-eclâmpsia, diabetes gestacional e parto prematuro, e a reavaliação do risco na perimenopausa e na menopausa. Também entram a avaliação de rotina dos determinantes sociais de saúde e o rastreamento de depressão e ansiedade.\n\nNo estilo de vida, a meta é de pelo menos **150 minutos por semana** de atividade aeróbica moderada a vigorosa, mais fortalecimento muscular em pelo menos **2 dias por semana**. A diretriz pede abstinência de tabaco, cigarro eletrônico e outros produtos com nicotina, e o rastreio de fumo passivo em quem não fuma."
+    }
+   ],
+   "na_prova": [
+    "Prevenção primária: risco estimado pela equação PREVENT, em 10 e 30 anos.",
+    "Escore de cálcio coronariano ajuda quando a decisão fica em dúvida.",
+    "Terapia hormonal da menopausa não é indicada só para prevenir doença cardiovascular.",
+    "Pré-eclâmpsia, diabetes gestacional e parto prematuro entram na avaliação de risco da mulher."
+   ]
+  }
+ }
+}
