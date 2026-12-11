@@ -12,7 +12,7 @@
    "link": "https://newsroom.heart.org/news/updated-accaha-guideline-emphasizes-primary-prevention-of-heart-disease-stroke-across-the-life-course"
   }
  ],
- "fontes_conferidas": 46,
+ "fontes_conferidas": 38,
  "fontes_que_nao_abriram": [
   "SBEM (erro 503)",
   "NICE (erro 403)",
@@ -55,5 +55,10 @@
     "Pré-eclâmpsia, diabetes gestacional e parto prematuro entram na avaliação de risco da mulher."
    ]
   }
+ },
+ "email": {
+  "status": "enviado",
+  "em": "2026-12-11T07:13:35-03:00",
+  "assunto": "📰 Radar do dia · 11/12: 1 novidade(s)"
  }
 }
