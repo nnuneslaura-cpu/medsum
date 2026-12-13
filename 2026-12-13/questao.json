@@ -1,0 +1,27 @@
+{
+  "edicao": 9,
+  "id_banco": "unifesp-2025-q13",
+  "banca": "UNIFESP 2025, R1, questão 13",
+  "pergunta_resumo": "Homem de 70 anos com adenocarcinoma de pulmão e linfonodos das cadeias 4 ipsilateral e 7 comprometidos, sem metástases no PET-CT: qual é a conduta mais adequada?",
+  "enunciado": "Homem, 70 anos de idade, apresenta adenocarcinoma em lobo superior do pulmão esquerdo. Durante estadiamento da neoplasia observou-se comprometimento dos linfonodos das cadeias 4 ipsilateral e 7. Não foram identificadas metástases no PET-CT. Qual a conduta mais adequada?",
+  "alternativas": {
+    "A": "Tratamento não cirúrgico.",
+    "B": "Lobectomia superior esquerda.",
+    "C": "Pneumonectomia esquerda.",
+    "D": "Segmentectomia esquerda."
+  },
+  "gabarito": "A",
+  "gabarito_texto": "Tratamento não cirúrgico: a doença é N2 multiestação (estágio III), e cirurgia como primeiro tratamento não é indicada.",
+  "comentario": "O gabarito continua A. O comprometimento das cadeias 4 ipsilateral e 7 caracteriza N2 em mais de uma estação (estágio III), e nesse cenário a cirurgia como primeiro tratamento não é indicada: o padrão é a quimiorradioterapia com platina, de preferência concomitante. Lobectomia, pneumonectomia e segmentectomia iniciais deixariam a doença mediastinal sem controle. É o tema do Radar #9: o novo PCDT do Câncer de Pulmão, que recebeu a recomendação final de aprovação da Conitec em 04/12/2026 (ainda depende de portaria), traz, para o estágio III irressecável sem progressão após a quimiorradioterapia com platina, o durvalumabe como consolidação, por até 12 meses. Atenção: o texto citado aqui é o da versão submetida à consulta pública nº 100; confira o texto final quando a portaria sair. Em casos selecionados, avaliados por equipe multidisciplinar como potencialmente ressecáveis, a cirurgia pode entrar depois de terapia neoadjuvante, mas nunca como primeiro passo.",
+  "por_que_nao": {
+    "B": "A lobectomia de início deixa a doença N2 multiestação sem controle sistêmico e mediastinal.",
+    "C": "A pneumonectomia é uma cirurgia ainda maior e também não é o primeiro tratamento no estágio III com N2 multiestação.",
+    "D": "A segmentectomia é uma ressecção ainda menor, sem papel no tratamento inicial da doença mediastinal."
+  },
+  "bonus_pergunta": "Após a quimiorradioterapia com platina, sem progressão da doença, qual medicamento o novo PCDT recomenda como consolidação no estágio III irressecável, e por quanto tempo?",
+  "bonus": "Durvalumabe, por até 12 meses ou até progressão da doença ou toxicidade inaceitável. Quem tem mutação de EGFR ou rearranjo de ALK não tem indicação desse medicamento.",
+  "fonte": "PCDT do Câncer de Pulmão, versão da consulta pública nº 100 (Conitec) e pauta da 158ª Reunião Ordinária de 04/12/2026 (recomendação final de aprovação) · https://www.gov.br/conitec/pt-br/midias/consultas/relatorios/2026/relatorio-preliminar-pcdt-do-cancer-de-pulmao-cp-100.pdf/@@display-file/file",
+  "tema": "Câncer de pulmão",
+  "subtema": "Doença N2 multiestação: tratamento não cirúrgico",
+  "origem": "Oficial"
+}
