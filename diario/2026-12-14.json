@@ -1,0 +1,80 @@
+{
+  "data": "2026-12-14",
+  "gerado_em": "2026-12-14T07:13:12-03:00",
+  "itens": [
+    {
+      "area": "Medicina Intensiva e Infectologia",
+      "fonte": "OMS 2026",
+      "titulo": "Primeira diretriz da OMS para o manejo clínico da sepse em adultos e crianças",
+      "o_que_mudou": "A OMS publicou em 11/12 sua primeira diretriz própria para as primeiras 48 horas de tratamento da sepse e do choque séptico, em adultos e crianças. Recomenda cristaloide balanceado em vez de soro fisiológico 0,9% (acima de 12 anos), contraindica amido (hidroxietilamido), prefere noradrenalina a dopamina e a adrenalina, sugere vasopressor precoce e PAM alvo mais baixa, de 60 a 65 mmHg. Também sugere corticoide (hidrocortisona 200 a 300 mg/dia) em adultos com sepse, transfusão restritiva, uso de lactato e tempo de enchimento capilar para guiar volume, hemocultura e não usar vitamina C intravenosa.",
+      "prova": "No choque séptico do adulto que não responde a volume, o vasopressor de primeira escolha é a noradrenalina (recomendação forte contra dopamina), com PAM alvo de 60 a 65 mmHg e cristaloide balanceado como fluido preferido.",
+      "roteiro": "A OMS acabou de lançar a primeira diretriz própria sobre sepse, e ela vale para adulto e criança. O foco são as primeiras 48 horas. No volume, a preferência é cristaloide balanceado em vez de soro fisiológico, e amido está proibido. Se o paciente não responde a volume, entra vasopressor cedo, e o primeiro é noradrenalina, não dopamina. A meta de pressão arterial média fica mais baixa, entre 60 e 65. Lactato e tempo de enchimento capilar ajudam a guiar o volume. E tem novidade no corticoide: a OMS sugere hidrocortisona em adultos com sepse. Na criança, só se o volume não restabeleceu a circulação. Vitamina C intravenosa, não. Na prova, guarde: noradrenalina primeiro, PAM 65, cristaloide balanceado. Toda segunda tem o Radar de Diretrizes, link na bio.",
+      "link": "https://www.who.int/publications/i/item/9789240127418"
+    },
+    {
+      "area": "Endocrinologia",
+      "fonte": "ADA 2027",
+      "titulo": "Standards of Care in Diabetes 2027 da Associação Americana de Diabetes",
+      "o_que_mudou": "A ADA lançou hoje (14/12) a edição 2027 do seu padrão de cuidado em diabetes. A monitorização contínua de glicose (CGM) passa a ser considerada já no diagnóstico e o indicador de manejo da glicose do CGM pode substituir a A1C quando ela não estiver disponível ou for pouco confiável; a parte cardiovascular adota as equações PREVENT, lipoproteína(a) e apolipoproteína B. Na obesidade, a meta inicial é perder 5 a 7% do peso, com preferência por terapias baseadas em agonista do GLP-1; na doença renal, a ênfase é no uso precoce de iSGLT2; e entra orientação nova sobre MASH, incluindo o resmetirom.",
+      "prova": "Diabético com doença renal crônica deve receber iSGLT2 cedo, e na obesidade associada ao diabetes a meta inicial é perder 5 a 7% do peso, preferindo terapias baseadas em GLP-1.",
+      "roteiro": "Saiu hoje o Standards of Care 2027 da Associação Americana de Diabetes, a diretriz que mais cai em prova de endócrino. O sensor de glicose ganha espaço: ele pode ser considerado já no diagnóstico, e o indicador do sensor pode substituir a hemoglobina glicada quando ela não for confiável. No risco cardiovascular, entram as equações PREVENT, a lipoproteína a e a apolipoproteína B. Na obesidade, a meta inicial é perder de cinco a sete por cento do peso, com preferência por terapias baseadas em GLP-1. Na doença renal, inibidor de SGLT2 cedo. E agora há um capítulo maior sobre esteato-hepatite, a MASH. Na prova: doença renal no diabético pede iSGLT2 precoce. Toda segunda tem o Radar de Diretrizes, link na bio.",
+      "link": "https://diabetes.org/newsroom/press-releases/american-diabetes-association-releases-standards-care-diabetes-2027"
+    },
+    {
+      "area": "Infectologia",
+      "fonte": "OPAS 2026",
+      "titulo": "Alerta epidemiológico da OPAS: hantavírus nas Américas",
+      "o_que_mudou": "A OPAS emitiu em 11/12 um alerta sobre hantavírus nas Américas, com casos em 2026 em áreas sem registro prévio ou recente e aumento de casos e da letalidade em países do Cone Sul. O alerta pede vigilância reforçada, diagnóstico oportuno, manejo adequado dos casos e comunicação de risco para as populações expostas. Não há mudança de tratamento: é um reforço do que já existia.",
+      "prova": "Hantavirose é doença de notificação, transmitida pela inalação de excretas de roedores silvestres, e a forma cardiopulmonar evolui rápido para insuficiência respiratória e choque.",
+      "roteiro": "A OPAS acendeu o alerta para hantavírus nas Américas. Em 2026, apareceram casos em áreas que não tinham registro recente, e no Cone Sul subiram os casos e a letalidade. Lembre como pega: inalação de partículas de urina e fezes de roedores silvestres, muito em área rural, galpão e paiol fechado. O quadro começa como síndrome febril inespecífica e pode virar, em poucos dias, a forma cardiopulmonar, com edema pulmonar e choque. Não tem antiviral específico: o tratamento é suporte, de preferência em terapia intensiva. Na prova, trabalhador rural com febre, mialgia e depois dispneia e infiltrado bilateral, pense em hantavírus e notifique. Toda segunda tem o Radar de Diretrizes, link na bio.",
+      "link": "https://www.paho.org/en/documents/epidemiological-alert-hantavirus-americas-region-11-december-2026"
+    }
+  ],
+  "fontes_conferidas": 33,
+  "fontes_que_nao_abriram": [
+    "NICE (erro 403)",
+    "ACOG (erro 402)",
+    "NCCN (erro 403)",
+    "ESMO (erro 404 e página de diretrizes vazia)",
+    "EASL (erro 404)",
+    "USPSTF (lista sem datas; página de recomendações recentes erro 404)",
+    "SBH Hipertensão (erro 404)",
+    "Diário Oficial da União (in.gov.br erro 502; edição de 11/12 conferida pela Legislação Diária do Conasems, sem portarias de protocolo)",
+    "CBC/SBCO (notícias sem data; SBCO não conferida)",
+    "Abertura parcial: CONITEC (lista de notícias vazia; consultas vigentes abriram), ANVISA (notícias não carregaram), FEBRASGO (lista vazia), SBI e AMIB (notícias sem data), AAP (lista de comunicados vazia), ADA (revista Diabetes Care erro 403; comunicado oficial abriu), PNI (calendário sem data de atualização)"
+  ],
+  "blog": {
+    "importante": true,
+    "motivo": "Primeira diretriz da OMS para sepse define noradrenalina como primeiro vasopressor, PAM alvo de 60 a 65 mmHg, cristaloide balanceado e corticoide em adultos com sepse.",
+    "post": {
+      "slug": "oms-2026-diretriz-sepse-noradrenalina-pam-65-corticoide",
+      "titulo": "Primeira diretriz de sepse da OMS: noradrenalina primeiro, PAM de 60 a 65 e cristaloide balanceado",
+      "linha_fina": "A Organização Mundial da Saúde publicou recomendações para as primeiras 48 horas da sepse em adultos e crianças, com novidades sobre fluidos, vasopressor e corticoide.",
+      "chapeu": "Medicina Intensiva",
+      "fonte": "OMS 2026",
+      "link_fonte": "https://www.who.int/publications/i/item/9789240127418",
+      "tema": "sepse-e-choque-septico-adulto",
+      "doenca": "sepse-e-choque-septico",
+      "secoes": [
+        {
+          "titulo": "O que mudou",
+          "texto": "A Organização Mundial da Saúde publicou em 11 de dezembro de 2026 a sua primeira diretriz sobre o manejo clínico da sepse. O documento vale para adultos e crianças com sepse ou choque séptico e foca nas **primeiras 48 horas** de internação.\n\nO texto cobre fluidos, monitorização da circulação, vasopressores, transfusão, corticoide, vitamina C e hemocultura. Esquemas de antibiótico ficaram de fora, porque dependem do paciente e da resistência local."
+        },
+        {
+          "titulo": "Antes e agora",
+          "texto": "No volume, a OMS **recomenda não usar amido** (hidroxietilamido), em recomendação forte. Sugere **cristaloide balanceado em vez de soro fisiológico 0,9%** em pessoas acima de 12 anos e sugere não somar albumina ao cristaloide em adultos.\n\nNo choque do adulto que não responde a volume, a **noradrenalina é o primeiro vasopressor**. A preferência sobre a dopamina é recomendação forte; sobre a adrenalina, é condicional. A OMS sugere iniciar o vasopressor **mais cedo**, depois de um volume inicial menor, e mirar uma **PAM mais baixa, de 60 a 65 mmHg**, evitando ficar abaixo de 60. Essas sugestões sobre vasopressor não se aplicam a crianças nem a gestantes.\n\nPara guiar o volume, a diretriz sugere usar **lactato** e **tempo de enchimento capilar** junto com o exame clínico. Em adultos, também sugere o teste de elevação passiva das pernas."
+        },
+        {
+          "titulo": "O que mais entrou",
+          "texto": "O ponto que mais chama atenção é o corticoide. A OMS sugere **corticoide em adultos com sepse suspeita ou confirmada**, com ou sem choque, já que não encontrou diferença entre os dois grupos. A dose citada é **hidrocortisona 200 a 300 mg por dia**.\n\nEm crianças, a regra é outra. O corticoide é sugerido só quando o volume **não** restabeleceu a circulação. Se a circulação voltou com volume, a sugestão é não usar.\n\nA diretriz ainda sugere **transfusão restritiva** na anemia, colher **hemocultura** na suspeita de sepse e **não usar vitamina C intravenosa**. Quase todas as recomendações são condicionais e com certeza de evidência baixa ou moderada."
+        }
+      ],
+      "na_prova": [
+        "No choque séptico do adulto que não responde a volume, o primeiro vasopressor é a noradrenalina, não a dopamina.",
+        "A PAM alvo sugerida é de 60 a 65 mmHg, evitando valores abaixo de 60.",
+        "Amido é contraindicado na ressuscitação, e o cristaloide balanceado é preferido ao soro fisiológico.",
+        "Na criança, corticoide só quando o volume não restabeleceu a circulação."
+      ]
+    }
+  }
+}
