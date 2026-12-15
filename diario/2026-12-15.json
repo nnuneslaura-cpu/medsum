@@ -17,5 +17,10 @@
   "blog": {
     "importante": false,
     "motivo": "Nenhuma diretriz nova ou atualizada foi publicada nas fontes oficiais no período."
+  },
+  "email": {
+    "status": "enviado",
+    "em": "2026-12-15T07:12:21-03:00",
+    "assunto": "📰 Radar do dia · 15/12: nada novo"
   }
 }
