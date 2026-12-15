@@ -1,0 +1,21 @@
+{
+  "data": "2026-12-15",
+  "gerado_em": "2026-12-15T07:12:08-03:00",
+  "itens": [],
+  "fontes_conferidas": 32,
+  "fontes_que_nao_abriram": [
+    "Diário Oficial da União (in.gov.br erro 502; Legislação Diária do Conasems só mostrou a edição de 11/12)",
+    "SBEM (erro 503)",
+    "SBR (domínio não liberado na rede da nuvem)",
+    "NICE (erro 403)",
+    "ACOG (erro 402)",
+    "AAP (erro 404)",
+    "ESMO (erro 404)",
+    "NCCN (erro 403)",
+    "Abertura parcial: CONITEC (lista de notícias vazia; consultas vigentes abriram), ANVISA (notícias não carregaram), PNI (calendário sem data de atualização), FEBRASGO (lista vazia), SBI e AMIB (notícias sem data), IDSA (lista não carregou), SBD (sem datas)"
+  ],
+  "blog": {
+    "importante": false,
+    "motivo": "Nenhuma diretriz nova ou atualizada foi publicada nas fontes oficiais no período."
+  }
+}
