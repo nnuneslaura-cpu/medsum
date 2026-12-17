@@ -1,0 +1,115 @@
+{
+  "data": "2026-12-17",
+  "gerado_em": "2026-12-17T07:18:42-03:00",
+  "itens": [
+    {
+      "area": "Neurologia",
+      "fonte": "AHA/ASA 2026",
+      "titulo": "Diretriz AHA/ASA 2026 para hemorragia intracerebral espontânea",
+      "o_que_mudou": "Publicada em 17/12, substitui a diretriz de 2022. Recomenda protocolos \"Code ICH\" com metas a partir da chegada ao pronto-socorro: imagem em até 25 minutos e, em até 1 hora, primeiro anti-hipertensivo, reversão do anticoagulante quando indicada e avaliação da neurocirurgia. Na PAS inicial entre 140 e 220 mmHg, a meta é 130 a 140 mmHg em até 30 minutos do início do tratamento; acima de 220, a queda deve ser mais cautelosa.",
+      "prova": "Hemorragia intracerebral com PAS entre 140 e 220 mmHg: baixar para 130 a 140 mmHg em até 30 minutos; acima de 220, reduzir com mais cautela.",
+      "roteiro": "Saiu a nova diretriz americana de AVC hemorrágico, e ela tem números que a banca adora. Publicada pela AHA e pela ASA em 17 de dezembro, ela substitui a de 2022. Primeiro, o tempo: o hospital deve ter um Code ICH, com tomografia em até 25 minutos e, em até uma hora, anti-hipertensivo, reversão do anticoagulante quando precisar e avaliação da neurocirurgia. Segundo, a pressão: se a sistólica inicial está entre 140 e 220, a meta é 130 a 140 em até 30 minutos. Acima de 220, a queda é mais cautelosa. A diretriz também diz para evitar reabilitação intensiva nas primeiras 24 horas e manter a pressão abaixo de 13 por 8 no longo prazo. Na prova, guarde: 140 a 220, alvo de 130 a 140, em 30 minutos. Toda segunda tem o Radar de Diretrizes, link na bio.",
+      "link": "https://newsroom.heart.org/news/new-stroke-guideline-calls-for-faster-diagnosis-coordinated-treatment-of-bleeding-strokes"
+    },
+    {
+      "area": "Infectologia",
+      "fonte": "MS/SESAI 2026",
+      "titulo": "Nota Técnica nº 27/2026-SESAI: síndrome gripal e SRAG em territórios indígenas",
+      "o_que_mudou": "Adapta o Guia de Influenza e a NT 11/2026 ao atendimento nas aldeias. Inclui hipertensão, obesidade (sem corte de IMC), malária e desnutrição como fatores de risco, manda iniciar oseltamivir de imediato, sem esperar confirmação, e define critérios de remoção, como SpO2 de 94% ou menos persistente e necessidade de oxigênio contínuo. Também prioriza a vacina contra VSR em gestantes a partir de 28 semanas.",
+      "prova": "Na síndrome gripal com fator de risco ou sinais de gravidade, o oseltamivir começa na hora, sem esperar o resultado do exame.",
+      "roteiro": "Uma nota técnica nova do Ministério da Saúde mostra um ponto de influenza que cai muito na prova. A Secretaria de Saúde Indígena publicou em 16 de dezembro como manejar síndrome gripal e SRAG nas aldeias. Ela amplia os fatores de risco nesse contexto: entram hipertensão, obesidade, malária e desnutrição. O oseltamivir é iniciado de imediato, sem esperar confirmação do vírus. E a remoção é indicada, por exemplo, com saturação de 94% ou menos persistente ou necessidade de oxigênio contínuo. Na prova, lembre: antiviral não espera exame no paciente de risco ou grave. Toda segunda tem o Radar de Diretrizes, link na bio.",
+      "link": "https://www.gov.br/saude/pt-br/centrais-de-conteudo/publicacoes/notas-tecnicas/2026/nota-tecnica-no-272026-covisicggasdapsisesaims.pdf/view"
+    },
+    {
+      "area": "Infectologia, Oncologia e Hematologia",
+      "fonte": "MS/SECTICS 2026",
+      "titulo": "Portarias SCTIE/MS nº 78 a 82/2026: terbinafina na esporotricose, ribociclibe adjuvante na mama e mais três incorporações no SUS",
+      "o_que_mudou": "Publicadas no DOU de 15/12, são decisões finais de incorporação. Entram no SUS a terbinafina em 2ª linha na esporotricose (falha, intolerância ou contraindicação ao itraconazol), o ribociclibe com inibidor de aromatase não esteroidal como adjuvante no câncer de mama inicial RH+/HER2- com linfonodo positivo e alto risco, o transplante alogênico no linfoma difuso de grandes células B que recidivou após transplante autólogo e a imunoglobulina subcutânea em imunodeficiências; a imunoglobulina intravenosa teve o uso ampliado nas imunodeficiências primárias de anticorpos. O prazo para oferta no SUS é de até 180 dias.",
+      "prova": "Esporotricose: itraconazol segue como primeira linha; terbinafina entra no SUS como segunda linha.",
+      "roteiro": "O SUS acabou de incorporar cinco tecnologias, e uma delas é de esporotricose, tema clássico de prova. Portarias publicadas em 15 de dezembro colocaram a terbinafina como segunda linha na esporotricose, para quem falha, não tolera ou tem contraindicação ao itraconazol. Ou seja, itraconazol continua sendo a primeira escolha. Também entraram o ribociclibe como adjuvante no câncer de mama inicial receptor hormonal positivo, HER2 negativo, com linfonodo positivo e alto risco, o transplante alogênico no linfoma difuso de grandes células B recidivado após autólogo e a imunoglobulina subcutânea em imunodeficiências. O SUS tem até 180 dias para oferecer. Toda segunda tem o Radar de Diretrizes, link na bio.",
+      "link": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=15/12/2026&jornal=515&pagina=182"
+    },
+    {
+      "area": "Neurologia",
+      "fonte": "CONITEC 2026 (consulta pública)",
+      "titulo": "Consulta pública nº 115/2026: rituximabe em primeira linha na esclerose múltipla remitente-recorrente",
+      "o_que_mudou": "A CONITEC deu recomendação preliminar favorável, por unanimidade, para incorporar o rituximabe na primeira linha da esclerose múltipla remitente-recorrente de atividade baixa a moderada, ao lado de opções como teriflunomida, glatirâmer e interferons. O relatório ressalta que a superioridade sobre as outras terapias não foi claramente demonstrada. Contribuições de 16/12/2026 a 04/01/2027.",
+      "prova": "Esclerose múltipla remitente-recorrente de baixa a moderada atividade: primeira linha do PCDT com imunomoduladores; rituximabe está em consulta pública para entrar nessa linha.",
+      "roteiro": "O rituximabe pode virar primeira linha na esclerose múltipla pelo SUS. A CONITEC abriu a consulta pública 115, com parecer preliminar favorável e unânime, para usar o rituximabe já no início da forma remitente-recorrente de atividade baixa a moderada. Hoje essa linha tem opções como teriflunomida, glatirâmer e interferons. O próprio relatório diz que a superioridade do rituximabe não foi claramente demonstrada. Ainda é proposta, então na prova vale o protocolo atual. A consulta vai até 4 de janeiro. Toda segunda tem o Radar de Diretrizes, link na bio.",
+      "link": "https://www.gov.br/conitec/pt-br/midias/consultas/relatorios/2026/relatorio-preliminar-rituximabe-em-primeira-linha-de-tratamento-para-pacientes-com-esclerose-multipla-cp-115.pdf"
+    },
+    {
+      "area": "Oncologia e Urologia",
+      "fonte": "CONITEC 2026 (consulta pública)",
+      "titulo": "Consulta pública nº 118/2026: durvalumabe perioperatório no câncer de bexiga músculo-invasivo",
+      "o_que_mudou": "A proposta é usar durvalumabe com gencitabina e cisplatina antes da cistectomia radical e durvalumabe sozinho depois da cirurgia, em adultos com câncer de bexiga músculo-invasivo elegíveis à cistectomia. A recomendação preliminar foi favorável, por maioria, com base no ganho de sobrevida livre de eventos e de sobrevida global do estudo NIAGARA. Contribuições até 04/01/2027.",
+      "prova": "Câncer de bexiga músculo-invasivo: quimioterapia neoadjuvante com cisplatina seguida de cistectomia radical é a base; a imunoterapia perioperatória está em consulta.",
+      "roteiro": "Câncer de bexiga músculo-invasivo pode ganhar imunoterapia no SUS. A CONITEC abriu a consulta pública 118 para o durvalumabe junto com gencitabina e cisplatina antes da cistectomia radical, e durvalumabe sozinho depois da cirurgia. O parecer preliminar foi favorável, por ganho de sobrevida livre de eventos e de sobrevida global. Para a prova, o raciocínio continua: tumor que invade a muscular pede quimioterapia neoadjuvante com cisplatina e cistectomia radical. A consulta vai até 4 de janeiro. Toda segunda tem o Radar de Diretrizes, link na bio.",
+      "link": "https://www.gov.br/conitec/pt-br/midias/consultas/relatorios/2026/relatorio-preliminar-durvalumabe-cp-118.pdf"
+    },
+    {
+      "area": "Hematologia",
+      "fonte": "CONITEC 2026 (consulta pública)",
+      "titulo": "Consulta pública nº 119/2026: Protocolo de Uso do venetoclax com azacitidina na leucemia mieloide aguda",
+      "o_que_mudou": "O venetoclax já tinha sido incorporado ao SUS em 2026 condicionado a um protocolo do Ministério. Agora o Protocolo de Uso, para adultos com leucemia mieloide aguda recém-diagnosticada inelegíveis à quimioterapia intensiva, está em consulta pública com parecer preliminar favorável. Contribuições até 04/01/2027.",
+      "prova": "LMA em idoso ou paciente inelegível à quimioterapia intensiva: agente hipometilante (azacitidina) associado ao venetoclax.",
+      "roteiro": "Leucemia mieloide aguda no paciente que não aguenta quimioterapia intensiva: o SUS está definindo como usar venetoclax com azacitidina. A CONITEC abriu a consulta pública 119 com o Protocolo de Uso para adultos recém-diagnosticados que não são candidatos à quimio intensiva. O venetoclax já tinha sido incorporado, faltava a regra de uso. Na prova, a ideia é: paciente frágil ou idoso com LMA recebe hipometilante, como a azacitidina, associado ao venetoclax. Toda segunda tem o Radar de Diretrizes, link na bio.",
+      "link": "https://www.gov.br/conitec/pt-br/midias/consultas/relatorios/2026/relatorio-preliminar-pu-venetoclax-azacitidina-na-lma-cp-119.pdf"
+    },
+    {
+      "area": "Hematologia",
+      "fonte": "CONITEC 2026 (consulta pública)",
+      "titulo": "Consulta pública nº 121/2026: Protocolo de Uso do FCR em primeira linha na leucemia linfocítica crônica",
+      "o_que_mudou": "Regulamenta o uso de rituximabe com fludarabina e ciclofosfamida (FCR), incorporado em 2023 mas dependente de protocolo. O texto prevê um esquema FCR-lite sem doses extras nem manutenção de rituximabe e exige profilaxia contra hepatite B (entecavir ou tenofovir) antes da 1ª infusão, além de aciclovir. Contribuições até 04/01/2027.",
+      "prova": "Antes de rituximabe, rastrear hepatite B e fazer profilaxia antiviral quando indicado, pelo risco de reativação.",
+      "roteiro": "Rituximabe e hepatite B: esse é o ponto de prova da nova consulta da CONITEC. A consulta pública 121 traz o Protocolo de Uso do FCR, rituximabe com fludarabina e ciclofosfamida, em primeira linha na leucemia linfocítica crônica. O texto exige profilaxia contra hepatite B, com entecavir ou tenofovir, antes da primeira infusão, e também aciclovir. O motivo é o risco de reativação viral com o anti-CD20. Na prova, guarde: rituximabe pede rastreio e proteção contra hepatite B. Toda segunda tem o Radar de Diretrizes, link na bio.",
+      "link": "https://www.gov.br/conitec/pt-br/midias/consultas/relatorios/2026/relatorio-preliminar-pu_rituximabe-na-llc-cp-121.pdf"
+    }
+  ],
+  "fontes_conferidas": 32,
+  "fontes_que_nao_abriram": [
+    "Diário Oficial da União de 17/12/2026 (não conferido: a busca do in.gov.br deu erro 502 e a edição não pôde ser baixada página a página)",
+    "SBEM (erro 503)",
+    "NICE (erro 403)",
+    "ACOG (erro 402)",
+    "ESMO (erro 404)",
+    "NCCN (erro 403)",
+    "EASL (erro 404)",
+    "ADA e GOLD (não abertas diretamente; últimas publicações já registradas)",
+    "Abertura parcial: CONITEC notícias (lista não carregou; consultas vigentes abriram), ANVISA (lista dinâmica), SBP (acervo exige login), FEBRASGO (notícias sem data), IDSA, AAP e USPSTF (itens sem data), ahajournals (403; comunicado oficial da AHA abriu)"
+  ],
+  "blog": {
+    "importante": true,
+    "motivo": "Muda a conduta na hemorragia intracerebral: meta de PAS de 130 a 140 mmHg em até 30 minutos quando a PAS inicial está entre 140 e 220, tempos do Code ICH e reabilitação só após 24 horas.",
+    "post": {
+      "slug": "aha-asa-2026-hemorragia-intracerebral-pas-130-140-code-ich",
+      "titulo": "AVC hemorrágico: diretriz AHA/ASA 2026 manda baixar a PAS para 130 a 140 em até 30 minutos",
+      "linha_fina": "Nova diretriz americana de hemorragia intracerebral substitui a de 2022, cria metas de tempo no pronto-socorro e define alvo de pressão, cirurgia minimamente invasiva e reabilitação.",
+      "chapeu": "Neurologia",
+      "fonte": "AHA/ASA 2026",
+      "link_fonte": "https://newsroom.heart.org/news/new-stroke-guideline-calls-for-faster-diagnosis-coordinated-treatment-of-bleeding-strokes",
+      "tema": "avc",
+      "doenca": null,
+      "secoes": [
+        {
+          "titulo": "O que mudou",
+          "texto": "A American Heart Association e a American Stroke Association publicaram em 17 de dezembro a **diretriz 2026 para o manejo da hemorragia intracerebral espontânea**. O texto substitui a versão de 2022 e foi publicado na revista Stroke.\n\nO foco é a velocidade. A diretriz recomenda que os hospitais tenham um protocolo padronizado chamado **Code ICH**, com metas contadas a partir da chegada ao pronto-socorro: **imagem do crânio em até 25 minutos** e, **em até 1 hora**, o primeiro anti-hipertensivo, a reversão do anticoagulante quando necessária e a avaliação da neurocirurgia."
+        },
+        {
+          "titulo": "Antes e agora",
+          "texto": "A diretriz anterior era a de 2022. O comunicado oficial não lista ponto a ponto o que mudou em relação a ela, mas traz as metas que passam a valer.\n\nPara a pressão arterial, em sangramento leve a moderado com **PAS inicial entre 140 e 220 mmHg**, a meta é **130 a 140 mmHg em até 30 minutos** do início do tratamento. Se a PAS inicial passa de **220 mmHg**, a redução deve ser **mais cautelosa**, porque a queda rápida pode prejudicar o rim.\n\nNo longo prazo, a meta é **PA abaixo de 130/80 mmHg**. Para quem segue acima do alvo, a diretriz sugere considerar um comprimido único com três anti-hipertensivos em dose baixa."
+        },
+        {
+          "titulo": "O que mais entrou",
+          "texto": "**Cirurgia minimamente invasiva:** em alguns pacientes com menos de 80 anos e sangramento moderado a grande perto da superfície do cérebro, retirar o hematoma em 24 a 48 horas do início pode melhorar a recuperação funcional. Nos sangramentos profundos, os estudos não mostraram o mesmo benefício.\n\n**Anticoagulante oral direto na fibrilação atrial:** a decisão de reiniciar deve ser compartilhada entre paciente, família e equipe, pesando risco de novo sangramento e de AVC isquêmico.\n\n**Anti-amiloide para Alzheimer:** se o paciente sangra em uso dessas drogas, a diretriz recomenda ressonância específica para detectar sangue no cérebro.\n\n**Reabilitação:** em pacientes estáveis, começar entre 24 e 48 horas do início dos sintomas e evitar reabilitação intensiva nas primeiras 24 horas."
+        }
+      ],
+      "na_prova": [
+        "Hemorragia intracerebral com PAS inicial entre 140 e 220 mmHg: alvo de 130 a 140 mmHg em até 30 minutos.",
+        "PAS inicial acima de 220 mmHg: redução mais cautelosa.",
+        "Code ICH: imagem em até 25 minutos; anti-hipertensivo, reversão do anticoagulante e avaliação da neurocirurgia em até 1 hora.",
+        "Evitar reabilitação intensiva nas primeiras 24 horas; meta de PA abaixo de 130/80 mmHg no longo prazo."
+      ]
+    }
+  }
+}
