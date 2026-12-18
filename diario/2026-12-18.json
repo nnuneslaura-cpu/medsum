@@ -1,0 +1,76 @@
+{
+  "data": "2026-12-18",
+  "gerado_em": "2026-12-18T07:14:43-03:00",
+  "itens": [
+    {
+      "area": "Infectologia / Preventiva",
+      "fonte": "Ministério da Saúde 2026",
+      "titulo": "Vacina mpox: SUS amplia a via intradérmica para pessoas com HIV e CD4 acima de 200",
+      "o_que_mudou": "Antes, pela Nota Técnica Conjunta nº 403/2026, a via intradérmica (0,1 mL) era só para usuários de PrEP e técnicos de laboratório, e toda pessoa vivendo com HIV recebia 0,5 mL por via subcutânea. Agora, segundo o Ministério da Saúde (17/12/2026), a via subcutânea fica prioritariamente para pessoas com HIV e CD4 abaixo de 200 células/mm³, e a intradérmica passa a valer para todas as pessoas com HIV e CD4 acima de 200, usuários de PrEP, profissionais de laboratório e pessoas de 18 a 49 anos após exposição de médio ou alto risco. O ministério também começou a distribuir 25 mil novas doses e pediu mais 127 mil à OPAS.",
+      "prova": "A via da vacina mpox depende do CD4: abaixo de 200 é subcutânea (0,5 mL); acima de 200, PrEP, laboratório e pós-exposição de 18 a 49 anos é intradérmica (0,1 mL), em duas doses com 28 dias de intervalo.",
+      "roteiro": "A vacina de mpox mudou de via no SUS, e isso é detalhe que a banca adora. Até novembro, toda pessoa vivendo com HIV tomava a dose cheia, 0,5 mL, por via subcutânea, e só usuário de PrEP e técnico de laboratório recebia a dose intradérmica de 0,1 mL. Agora o Ministério da Saúde separou pelo CD4. CD4 abaixo de 200: continua subcutânea. CD4 acima de 200: passa para intradérmica, junto com PrEP, profissional de laboratório e quem tem de 18 a 49 anos e teve exposição de médio ou alto risco. O esquema segue com duas doses e 28 dias de intervalo. Na prova, lembre: quem decide a via é o CD4, e o corte é 200. Toda segunda tem o Radar de Diretrizes, link na bio.",
+      "link": "https://www.gov.br/saude/pt-br/assuntos/noticias/2026/dezembro/mpox-ministerio-da-saude-inicia-distribuicao-das-25-mil-novas-doses-da-vacina-e-solicita-mais-127-mil-ao-fundo-da-organizacao-pan-americana-da-saude"
+    },
+    {
+      "area": "Neurologia / Pediatria",
+      "fonte": "ABN e SBNi 2026",
+      "titulo": "Nota técnica ABN/SBNi: microangiopatia trombótica após terapia gênica (Zolgensma) na AME",
+      "o_que_mudou": "A Academia Brasileira de Neurologia e a Sociedade Brasileira de Neurologia Infantil publicaram em 17/12/2026 uma nota técnica sobre a microangiopatia trombótica, evento adverso raro e grave da terapia gênica da atrofia muscular espinhal. Ela organiza a conduta: antes da infusão, investigar infecção recente, revisar vacinas, fatores genéticos e exames; depois, exames no 3º e no 7º dia, controle semanal no 1º mês e quinzenal no 2º e 3º meses. Nos casos confirmados, eculizumabe imediato em terapia intensiva.",
+      "prova": "Criança com AME que recebeu terapia gênica e evolui com febre, vômitos, urina escura, desidratação ou hipertensão deve ser investigada para microangiopatia trombótica.",
+      "roteiro": "Bebê com atrofia muscular espinhal recebeu a terapia gênica e dias depois aparece com urina escura e pressão alta. O que você pensa? A Academia Brasileira de Neurologia e a Sociedade Brasileira de Neurologia Infantil lançaram uma nota técnica sobre uma complicação rara e grave desse tratamento: a microangiopatia trombótica. Antes da infusão, investigar infecção recente, revisar vacinas e colher exames. Depois, exames no terceiro e no sétimo dia, controle semanal no primeiro mês e quinzenal até o terceiro. Sinais de alerta: febre, prostração, urina escura, vômitos, desidratação e hipertensão. Confirmou, o tratamento é eculizumabe imediato, em terapia intensiva. Toda segunda tem o Radar de Diretrizes, link na bio.",
+      "link": "https://abneuro.org.br/2026/12/17/abn-e-sbni-elaboram-nota-tecnica-com-orientacoes-sobre-complicacao-associada-ao-zolgensma-no-tratamento-da-ame/"
+    }
+  ],
+  "fontes_conferidas": 28,
+  "fontes_que_nao_abriram": [
+    "Diário Oficial da União de 16 a 18/12/2026 (erro 502 no in.gov.br; a Rename 2026 (Portaria GM/MS nº 12.741, DOU 16/12) não pôde ser conferida no texto oficial)",
+    "CONITEC notícias (lista não carregou; consultas vigentes e PCDT abriram)",
+    "ANVISA (lista de notícias dinâmica não carregou)",
+    "FEBRASGO (lista dinâmica não carregou)",
+    "SBEM (erro 503)",
+    "SBPT (redirecionamento para imagem)",
+    "SBR (verificação anti-robô)",
+    "CBC/SBCO (erro 404)",
+    "ACC (erro 404)",
+    "GOLD (verificação anti-robô)",
+    "NICE (erro 403)",
+    "ACOG (erro 402)",
+    "ESMO (erro 404 e página sem lista)",
+    "NCCN (erro 403)",
+    "Abertura parcial: SBI, USPSTF, IDSA e AAP (itens sem data); SBP (documento de 17/12 sobre incongruência de gênero exige login)"
+  ],
+  "blog": {
+    "importante": true,
+    "motivo": "Muda a via da vacina mpox: pessoas com HIV e CD4 acima de 200 passam para a dose intradérmica, e a subcutânea fica para CD4 abaixo de 200.",
+    "post": {
+      "slug": "ms-2026-vacina-mpox-intradermica-hiv-cd4-acima-200",
+      "titulo": "Vacina mpox: SUS passa a usar via intradérmica em pessoas com HIV e CD4 acima de 200",
+      "linha_fina": "O Ministério da Saúde separou a via da vacina contra a mpox pelo CD4. Abaixo de 200, segue subcutânea. Acima de 200, PrEP, laboratório e pós-exposição de 18 a 49 anos, a dose passa a ser intradérmica.",
+      "chapeu": "Infectologia",
+      "fonte": "Ministério da Saúde 2026",
+      "link_fonte": "https://www.gov.br/saude/pt-br/assuntos/noticias/2026/dezembro/mpox-ministerio-da-saude-inicia-distribuicao-das-25-mil-novas-doses-da-vacina-e-solicita-mais-127-mil-ao-fundo-da-organizacao-pan-americana-da-saude",
+      "tema": "hiv-aids",
+      "doenca": "hiv-e-aids",
+      "secoes": [
+        {
+          "titulo": "O que mudou",
+          "texto": "O Ministério da Saúde anunciou em 17 de dezembro de 2026 uma nova divisão da vacina contra a mpox por via de aplicação. A **via subcutânea** passa a ser recomendada, prioritariamente, para pessoas vivendo com HIV/aids com **CD4 abaixo de 200 células/mm³**.\n\nA **via intradérmica** passa a valer para todas as pessoas vivendo com HIV com **CD4 acima de 200**, para usuários da profilaxia pré-exposição ao HIV (PrEP), para profissionais de laboratório que manipulam amostras de mpox e para pessoas de **18 a 49 anos** após exposição de médio ou alto risco a casos suspeitos, prováveis ou confirmados.\n\nNo mesmo anúncio, o ministério informou que começou a distribuir 25 mil novas doses a 18 estados e pediu mais 127 mil doses pelo Fundo Rotatório da OPAS, com chegada prevista a partir de janeiro."
+        },
+        {
+          "titulo": "Antes e agora",
+          "texto": "Em novembro, a **Nota Técnica Conjunta nº 403/2026** liberou a via intradérmica, com **0,1 mL**, só para usuários de PrEP e técnicos de laboratório sem HIV ou outra imunodeficiência. Para toda pessoa vivendo com HIV, a nota mantinha **0,5 mL por via subcutânea**, independentemente do CD4. O motivo era que os estudos tinham poucas pessoas com HIV.\n\nAgora o corte passou a ser o CD4. Com CD4 abaixo de 200, a pessoa segue na via subcutânea. Com CD4 acima de 200, entra na via intradérmica.\n\nO esquema da nota técnica continua: a partir de 18 anos, **duas doses com intervalo de 28 dias**, sem diluir a suspensão. Na pós-exposição, a nota orienta vacinar de preferência nos primeiros 4 dias, podendo ir até 14 dias, desde que não haja sinais ou sintomas da doença."
+        },
+        {
+          "titulo": "Por que a mudança",
+          "texto": "A dose intradérmica usa um volume menor, o que permite vacinar mais pessoas com o mesmo frasco. A nota técnica cita um ensaio clínico com 225 adultos em que duas doses intradérmicas de 0,1 mL tiveram resposta de anticorpos não inferior à dose subcutânea padrão de 0,5 mL. A OMS recomenda essa estratégia quando há pouca vacina disponível.\n\nO ministério lembra que a OMS não recomenda vacinação em massa contra a mpox, e sim dos grupos mais vulneráveis, em especial pessoas com HIV e CD4 baixo. Para elas, manter o tratamento antirretroviral segue essencial para evitar formas graves."
+        }
+      ],
+      "na_prova": [
+        "Vacina mpox em pessoa com HIV: a via depende do CD4, com corte em 200 células/mm³.",
+        "CD4 abaixo de 200: 0,5 mL por via subcutânea. CD4 acima de 200, PrEP e laboratório: 0,1 mL por via intradérmica.",
+        "Esquema de duas doses com intervalo de 28 dias, a partir de 18 anos.",
+        "Pós-exposição de médio ou alto risco (18 a 49 anos): de preferência em até 4 dias, podendo ir até 14 dias sem sintomas."
+      ]
+    }
+  }
+}
