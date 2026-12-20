@@ -1,0 +1,27 @@
+{
+  "edicao": 10,
+  "id_banco": "unifesp-2024-q84",
+  "banca": "UNIFESP 2024, R1, questão 84",
+  "pergunta_resumo": "Contraindicação da vacina rotavírus em lactentes.",
+  "enunciado": "Rotavírus é o patógeno que mais frequentemente causa gastroenterite aguda em lactentes, constituindo importante causa de internações hospitalares. A vacinação é importante estratégia para redução da sua morbidade, mas é contraindicada em qual das seguintes situações?",
+  "alternativas": {
+    "A": "História familiar de intussuscepção intestinal.",
+    "B": "Imunodeficiência combinada grave.",
+    "C": "Prematuridade extrema.",
+    "D": "Contactante domiciliar no primeiro trimestre de gestação."
+  },
+  "gabarito": "B",
+  "gabarito_texto": "Imunodeficiência combinada grave (SCID): a vacina é de vírus vivo atenuado e pode causar gastroenterite prolongada pelo vírus vacinal.",
+  "comentario": "O gabarito continua B. A vacina rotavírus é de vírus vivo atenuado e está contraindicada na imunodeficiência combinada grave, em que o vírus vacinal pode causar gastroenterite grave e prolongada. A Nota Técnica nº 130/2026 do PNI (tema do Radar #10) repete a lista de contraindicações: hipersensibilidade à vacina ou a componente da fórmula, história de intussuscepção intestinal, malformação congênita do trato gastrointestinal não corrigida (como o divertículo de Meckel) e SCID. O que a nota traz de novo é que a internação, por si só, não impede a vacinação: a criança hospitalizada em unidade neonatal ou pediátrica, a termo ou prematura, pode ser vacinada pela idade cronológica, se estiver clinicamente estável e sem contraindicação, com precauções de contato e cuidado com as fraldas.",
+  "por_que_nao": {
+    "A": "A contraindicação é a história PESSOAL de intussuscepção, não a familiar.",
+    "C": "Prematuridade não contraindica: o prematuro é vacinado pela idade cronológica, não pela corrigida.",
+    "D": "Conviver com gestante não impede a vacinação; apenas reforça a higiene das mãos na troca de fraldas."
+  },
+  "bonus_pergunta": "Pela Nota Técnica nº 130/2026, a criança prematura internada em UTI neonatal pode receber a vacina rotavírus? Pela idade cronológica ou pela corrigida? E se ela vomitar logo depois da dose, repete?",
+  "bonus": "Pode, desde que clinicamente estável e sem contraindicação: a internação sozinha não impede. Vale a idade cronológica, não a corrigida. Se regurgitar, vomitar ou cuspir a vacina, a dose NÃO é repetida. Limites de idade: 1ª dose de 1 mês e 15 dias até 11 meses e 29 dias; 2ª dose de 3 meses e 15 dias até 23 meses e 29 dias.",
+  "fonte": "Nota Técnica nº 130/2026-CGICI/DPNI/SVSA/MS (assinada em 11/12/2026) · https://www.gov.br/saude/pt-br/centrais-de-conteudo/publicacoes/notas-tecnicas/2026/nota-tecnica-no-130-2026-cgici-dpni-svsa-ms.pdf/view",
+  "tema": "Imunizações",
+  "subtema": "Vacina rotavírus: contraindicações",
+  "origem": "Oficial"
+}
