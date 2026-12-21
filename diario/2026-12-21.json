@@ -1,0 +1,35 @@
+{
+  "data": "2026-12-21",
+  "gerado_em": "2026-12-21T07:12:46-03:00",
+  "itens": [
+    {
+      "area": "Infectologia / Preventiva",
+      "fonte": "Ministério da Saúde/PNI 2026",
+      "titulo": "Nota Técnica Conjunta nº 493/2026: novas regras da vacinação contra a mpox (via pelo CD4, vias intercambiáveis, pós-exposição até 14 dias)",
+      "o_que_mudou": "A nota oficial, publicada em 18/12/2026, revoga os itens sobre via e escalonamento da Nota Técnica nº 403/2026. Antes, toda pessoa vivendo com HIV recebia 0,5 mL subcutâneo e a ampliação era escalonada; agora, a via intradérmica (0,1 mL) vale para PVHA com CD4 acima de 200, PrEP e técnicos de laboratório, a subcutânea (0,5 mL) fica para CD4 abaixo de 200 ou outra imunodeficiência, as duas vias são intercambiáveis e o esquema atrasado não é reiniciado. Após 15 dias do descongelamento do frasco, a vacina é ampliada ao mesmo tempo para todos os grupos elegíveis, sem ordem de prioridade, mantendo a prioridade de quem tem CD4 abaixo de 200.",
+      "prova": "Mpox: duas doses com 28 dias de intervalo a partir de 18 anos; CD4 acima de 200 recebe 0,1 mL intradérmico e CD4 abaixo de 200 recebe 0,5 mL subcutâneo; na pós-exposição de alto risco (18 a 49 anos), vacinar de preferência em até 4 dias, podendo ir até 14 dias se não houver sintomas.",
+      "roteiro": "Saiu o documento oficial da vacina de mpox, e ele traz detalhes que a banca adora. A Nota Técnica 493 de 2026 confirma: quem decide a via é o CD4. Acima de 200, PrEP e técnico de laboratório tomam 0,1 mL intradérmico. Abaixo de 200, ou com outra imunodeficiência, 0,5 mL subcutâneo. São duas doses com 28 dias de intervalo, a partir de 18 anos, e as duas vias podem ser trocadas entre a primeira e a segunda dose. Atrasou? Não reinicia o esquema. Na pós-exposição de alto risco, de 18 a 49 anos, o ideal é vacinar em até 4 dias, e dá para fazer até 14 dias se a pessoa não tiver sintomas. E não pode aplicar junto com a vacina de covid. Toda segunda tem o Radar de Diretrizes, link na bio.",
+      "link": "https://www.gov.br/saude/pt-br/centrais-de-conteudo/publicacoes/notas-tecnicas/2026/nota-tecnica-conjunta-no-493-2026-dpni-dathi-svsa-ms.pdf/view"
+    }
+  ],
+  "fontes_conferidas": 32,
+  "fontes_que_nao_abriram": [
+    "Diário Oficial da União de 18 a 21/12/2026 (erro 502 no in.gov.br; edição de 18/12 conferida pelo resumo de legislação do Conasems, sem ato de protocolo ou vacina)",
+    "SBEM (erro 503)",
+    "SBPT (redirecionamento para imagem)",
+    "SBR (domínio bloqueado na rede desta sessão)",
+    "SBH (erro 404)",
+    "GOLD (verificação anti-robô)",
+    "NICE (erro 403)",
+    "ACOG (erro 402)",
+    "USPSTF (erro 400)",
+    "ESMO (erro 404)",
+    "NCCN (erro 403)",
+    "ACC (erro 404)",
+    "Abertura parcial: CONITEC notícias (lista vazia; consultas vigentes abriram, nenhuma nova desde 16/12), ANVISA e FEBRASGO (listas dinâmicas não carregaram), SBD (site de notícias 404; site da diretriz abriu), SBI, AMIB, CBC, IDSA, KDIGO e AASLD (itens sem data), CDC (sala de imprensa desatualizada), ADA (só por busca; Standards 2027 já registrados em 14/12)"
+  ],
+  "blog": {
+    "importante": false,
+    "motivo": "A única novidade é a nota técnica oficial da vacina mpox, e esse assunto já virou post do blog em 18/12/2026."
+  }
+}
