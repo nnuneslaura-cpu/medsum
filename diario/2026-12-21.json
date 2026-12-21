@@ -31,5 +31,10 @@
   "blog": {
     "importante": false,
     "motivo": "A única novidade é a nota técnica oficial da vacina mpox, e esse assunto já virou post do blog em 18/12/2026."
+  },
+  "email": {
+    "status": "enviado",
+    "em": "2026-12-21T07:13:07-03:00",
+    "assunto": "📰 Radar do dia · 21/12: 1 novidade"
   }
 }
