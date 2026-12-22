@@ -21,5 +21,10 @@
   "blog": {
     "importante": false,
     "motivo": "Não houve diretriz nova ou atualizada que mude conduta entre 20 e 22/12/2026 nas fontes conferidas."
+  },
+  "email": {
+    "status": "enviado",
+    "em": "2026-12-22T07:12:00-03:00",
+    "assunto": "📰 Radar do dia · 22/12: nada novo"
   }
 }
