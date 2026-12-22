@@ -1,0 +1,25 @@
+{
+  "data": "2026-12-22",
+  "gerado_em": "2026-12-22T07:11:48-03:00",
+  "itens": [],
+  "fontes_conferidas": 29,
+  "fontes_que_nao_abriram": [
+    "Diário Oficial da União de 19 a 22/12/2026 (erro 502 no in.gov.br; resumo de legislação do Conasems dos dias 19 a 22/12 ainda não disponível)",
+    "SBD (erro 404)",
+    "SBPT (redirecionamento para imagem)",
+    "SBH (erro 404)",
+    "SBR (domínio bloqueado na rede desta sessão)",
+    "SBCO (erro 404)",
+    "ADA (erro 403)",
+    "GOLD (verificação anti-robô)",
+    "NICE (erro 403)",
+    "ACOG (erro 402)",
+    "USPSTF (erro 404)",
+    "NCCN (erro 403)",
+    "Abertura parcial: CONITEC notícias (lista vazia; consultas vigentes e PCDT abriram, nada novo desde 16/12), ANVISA e FEBRASGO (listas dinâmicas não carregaram), SBI, AMIB, CBC, KDIGO e AAP (itens sem data), ESMO (página sem lista)"
+  ],
+  "blog": {
+    "importante": false,
+    "motivo": "Não houve diretriz nova ou atualizada que mude conduta entre 20 e 22/12/2026 nas fontes conferidas."
+  }
+}
