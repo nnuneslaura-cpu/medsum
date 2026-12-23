@@ -1,0 +1,65 @@
+{
+  "data": "2026-12-23",
+  "gerado_em": "2026-12-23T07:13:07-03:00",
+  "itens": [
+    {
+      "area": "Nefrologia",
+      "fonte": "Ministério da Saúde 2026",
+      "titulo": "Novo PCDT da Anemia na Doença Renal Crônica (Portaria Conjunta SAES/SCTIE nº 116/2026)",
+      "o_que_mudou": "Antes, o SUS seguia os protocolos de 2017 da Portaria SAS/MS nº 365/2017, com reposição de ferro e alfaepoetina tratadas em documentos separados. Agora há um protocolo único, publicado no Diário Oficial de 21/12/2026, que revoga a portaria de 2017 e inclui a carboximaltose férrica e a derisomaltose férrica para adultos em tratamento conservador ou diálise peritoneal com intolerância, má adesão ou resposta insuficiente ao ferro oral. O alvo de hemoglobina no adulto é de 10 a 12 g/dL, sem passar de 13 g/dL.",
+      "prova": "Repor ferro antes da eritropoetina: deficiência absoluta é ferritina abaixo de 100 ng/mL (abaixo de 200 na hemodiálise) com saturação de transferrina abaixo de 20%, e o alvo de hemoglobina no adulto é 10 a 12 g/dL.",
+      "roteiro": "Saiu protocolo novo do Ministério da Saúde para anemia na doença renal crônica, e isso cai na prova. Os protocolos de 2017, que tratavam ferro e eritropoetina separados, foram revogados. Agora é um documento único. A novidade no tratamento: adulto em tratamento conservador ou em diálise peritoneal que não tolera ferro oral, não adere ou não responde pode receber carboximaltose férrica ou derisomaltose férrica, na veia. Na prova, lembre a ordem: primeiro corrige o ferro, depois pensa em alfaepoetina. Deficiência absoluta de ferro é ferritina abaixo de 100, ou abaixo de 200 na hemodiálise, com saturação de transferrina abaixo de 20 por cento. E o alvo de hemoglobina no adulto é entre 10 e 12, nunca acima de 13. Toda segunda tem o Radar de Diretrizes, link na bio.",
+      "link": "https://www.gov.br/saude/pt-br/assuntos/pcdt/a/anemia-na-doenca-renal-cronica"
+    }
+  ],
+  "fontes_conferidas": 28,
+  "fontes_que_nao_abriram": [
+    "Diário Oficial da União (erro 502 no in.gov.br; edição de 21/12/2026 conferida pelo resumo de legislação do Conasems)",
+    "SBEM (erro 503)",
+    "SBPT (redirecionamento para imagem)",
+    "SBH (erro 404)",
+    "ADA (erro 403)",
+    "NICE (erro 403)",
+    "AAP (erro 403)",
+    "ACOG (erro 402)",
+    "USPSTF (erro 404)",
+    "ESMO (erro 404)",
+    "NCCN (erro 403)",
+    "EASL (erro 404)",
+    "Abertura parcial: CONITEC notícias (lista vazia; consultas vigentes abriram, nenhuma nova desde 16/12), ANVISA e FEBRASGO (listas dinâmicas não carregaram), SBD, SBI, AMIB, CBC, IDSA, KDIGO e AASLD (itens sem data), CDC (sala de imprensa desatualizada), calendário do PNI (sem data de atualização)"
+  ],
+  "blog": {
+    "importante": true,
+    "motivo": "O novo PCDT do SUS inclui carboximaltose e derisomaltose férrica como opção de ferro na veia para adultos fora da hemodiálise que falham ao ferro oral, em protocolo único com a eritropoetina.",
+    "post": {
+      "slug": "pcdt-2026-anemia-doenca-renal-cronica-ferro-endovenoso",
+      "titulo": "Anemia na DRC: novo PCDT unifica ferro e eritropoetina e inclui dois ferros na veia",
+      "linha_fina": "Portaria do Ministério da Saúde publicada em 21/12/2026 revoga os protocolos de 2017 e inclui carboximaltose férrica e derisomaltose férrica para adultos fora da hemodiálise que não toleram ferro oral.",
+      "chapeu": "Nefrologia",
+      "fonte": "Ministério da Saúde 2026",
+      "link_fonte": "https://www.gov.br/saude/pt-br/assuntos/pcdt/a/anemia-na-doenca-renal-cronica",
+      "tema": "doenca-renal-cronica",
+      "doenca": "doenca-renal-cronica",
+      "secoes": [
+        {
+          "titulo": "O que mudou",
+          "texto": "O Ministério da Saúde aprovou o novo **Protocolo Clínico e Diretrizes Terapêuticas (PCDT) da Anemia na Doença Renal Crônica**, pela Portaria Conjunta SAES/SCTIE nº 116, de 4 de dezembro de 2026. O texto saiu no Diário Oficial de 21 de dezembro e vale desde a publicação.\n\nA portaria revoga a Portaria SAS/MS nº 365, de 2017. Segundo o histórico do próprio protocolo, a nova versão **unifica os PCDT** de reposição de ferro e de alfaepoetina e **inclui a carboximaltose férrica e a derisomaltose férrica**, dois ferros intravenosos já incorporados ao SUS em 2023 e 2024."
+        },
+        {
+          "titulo": "Antes e agora",
+          "texto": "Antes, o SUS tinha protocolos separados para o ferro e para a eritropoetina, e o texto não trazia a carboximaltose nem a derisomaltose férrica.\n\nAgora, tudo está em um documento só. O sacarato segue disponível para crianças e adultos, em hemodiálise, diálise peritoneal ou tratamento conservador. A **carboximaltose férrica** e a **derisomaltose férrica** entram só para adultos em tratamento conservador ou diálise peritoneal que tenham intolerância gastrointestinal, má adesão ou resposta insuficiente ao ferro oral. A dose é de 500 a 1.000 mg por semana ou a cada 15 dias, até atingir os alvos.\n\nO protocolo diz que quem mais se beneficia são pacientes em que é preciso poupar acesso venoso, pacientes com doença cardiovascular e pacientes em que é possível reduzir ou evitar a alfaepoetina."
+        },
+        {
+          "titulo": "Os números do protocolo",
+          "texto": "Anemia na DRC é hemoglobina abaixo de 13 g/dL em homens e mulheres na pós-menopausa e abaixo de 12 g/dL em mulheres na pré-menopausa.\n\n**Deficiência absoluta de ferro:** ferritina abaixo de 100 ng/mL (abaixo de 200 ng/mL na hemodiálise) e saturação de transferrina abaixo de 20%. **Deficiência funcional:** ferritina entre 100 e 800 ng/mL (200 a 800 na hemodiálise) com saturação abaixo de 20%. **Sobrecarga:** ferritina acima de 800 ng/mL e saturação acima de 40%; nesse caso, o ferro é suspenso.\n\nO ferro é indicado no adulto com hemoglobina abaixo de 10 g/dL e deficiência absoluta ou funcional. A **alfaepoetina** segue como agente de escolha. O alvo de hemoglobina é de **10 a 12 g/dL no adulto** e de 11 a 12 g/dL em crianças e adolescentes, sem passar de 13 g/dL, porque acima disso aumentam mortalidade e eventos trombóticos. Após cada ajuste de dose, a hemoglobina deve ser checada a cada 4 semanas."
+        }
+      ],
+      "na_prova": [
+        "Na anemia da DRC, corrige-se o ferro antes de iniciar a eritropoetina.",
+        "Deficiência absoluta de ferro: ferritina abaixo de 100 ng/mL (abaixo de 200 na hemodiálise) e saturação de transferrina abaixo de 20%.",
+        "Alvo de hemoglobina no adulto: 10 a 12 g/dL, sem passar de 13 g/dL.",
+        "Carboximaltose e derisomaltose férrica: adulto em tratamento conservador ou diálise peritoneal que falhou ou não tolera o ferro oral."
+      ]
+    }
+  }
+}
