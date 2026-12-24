@@ -1,0 +1,24 @@
+{
+  "data": "2026-12-24",
+  "gerado_em": "2026-12-24T07:13:58-03:00",
+  "itens": [],
+  "fontes_conferidas": 30,
+  "fontes_que_nao_abriram": [
+    "Diário Oficial da União (in.gov.br com erro 502; edições de 22 e 23/12/2026 conferidas pelo resumo de legislação diária do Conasems, sem ato de protocolo, vacina ou incorporação; edição de 24/12 não conferida)",
+    "SBEM (erro 503)",
+    "SBPT (redirecionamento para imagem)",
+    "SBR (verificação anti-robô)",
+    "SBCO (não aberta)",
+    "OPAS (página de notícias erro 404)",
+    "GOLD (verificação anti-robô)",
+    "NICE (erro 403)",
+    "ACOG (erro 402)",
+    "NCCN (erro 403)",
+    "EASL (erro 404)",
+    "Abertura parcial: CONITEC notícias (lista vazia; consultas vigentes e PCDT abriram, nenhuma consulta nova desde 16/12), ANVISA e FEBRASGO (listas dinâmicas não carregaram), AMIB, CBC, IDSA, KDIGO e AASLD (itens sem data), ESMO (página sem lista), CDC (sala de imprensa desatualizada; MMWR abriu), calendário do PNI (sem data de atualização)"
+  ],
+  "blog": {
+    "importante": false,
+    "motivo": "Não houve diretriz nova ou atualizada que mude conduta entre 22 e 24/12/2026 nas fontes oficiais conferidas."
+  }
+}
