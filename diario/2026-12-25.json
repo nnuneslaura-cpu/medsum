@@ -29,5 +29,10 @@
   "blog": {
     "importante": false,
     "motivo": "O texto final do novo PCDT do Transtorno Bipolar ainda não está no site do Ministério da Saúde; só há a portaria e a versão preliminar da consulta pública, então não dá para conferir cada mudança de conduta na fonte oficial."
+  },
+  "email": {
+    "status": "enviado",
+    "em": "2026-12-25T07:14:22-03:00",
+    "assunto": "📰 Radar do dia · 25/12: 1 novidade"
   }
 }
