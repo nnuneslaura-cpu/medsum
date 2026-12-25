@@ -1,0 +1,33 @@
+{
+  "data": "2026-12-25",
+  "gerado_em": "2026-12-25T07:13:28-03:00",
+  "itens": [
+    {
+      "area": "Psiquiatria",
+      "fonte": "Ministério da Saúde 2026",
+      "titulo": "Novo PCDT do Transtorno Bipolar (Portaria Conjunta SAES/SCTIE nº 120/2026)",
+      "o_que_mudou": "Antes, o SUS tinha o PCDT do Transtorno Afetivo Bipolar do Tipo I, de 2016 (Portaria SAS/MS nº 315), que agora foi revogado. O novo protocolo, publicado no DOU de 24/12/2026, se chama Transtorno Bipolar e, na versão levada à consulta pública, passa a cobrir também o tipo II, com opções por fase: mania ou hipomania, depressão bipolar e manutenção. O texto final completo ainda vai ser publicado no site do Ministério da Saúde.",
+      "prova": "Lítio segue como estabilizador de primeira linha (único com redução comprovada de suicídio), lamotrigina não trata mania e antidepressivo deve ser suspenso se houver sintomas maníacos.",
+      "roteiro": "O SUS acabou de trocar o protocolo de transtorno bipolar, e isso vai cair na sua prova. Saiu no Diário Oficial do dia 24 de dezembro a portaria que aprova o novo protocolo clínico do Transtorno Bipolar. O antigo, de 2016, falava só do tipo um. O novo, na versão que passou por consulta pública, inclui também o tipo dois e organiza o tratamento por fase: mania, depressão bipolar e manutenção. Na prova, guarde três coisas. Lítio continua sendo o estabilizador de humor de primeira linha e é o único com redução comprovada de suicídio. Lamotrigina não serve para tratar mania, fica para a depressão. E se o paciente está com sintomas maníacos, suspende o antidepressivo. Toda segunda tem o Radar de Diretrizes, link na bio.",
+      "link": "https://www.in.gov.br/web/dou/-/portaria-conjunta-saes/sctie-n-120-de-17-de-dezembro-de-2026-752638882"
+    }
+  ],
+  "fontes_conferidas": 27,
+  "fontes_que_nao_abriram": [
+    "Diário Oficial da União (página de leitura do in.gov.br veio vazia; edições de 23 e 24/12 conferidas pelo resumo de legislação diária do Conasems e o ato do PCDT do Transtorno Bipolar aberto direto no DOU; edição de 25/12 sem expediente)",
+    "Notas técnicas da SVSA (erro 404)",
+    "SBPT (redirecionamento para imagem)",
+    "SBR (verificação anti-robô)",
+    "GOLD (verificação anti-robô)",
+    "OPAS (página de notícias erro 404)",
+    "NICE (erro 403)",
+    "ACOG (erro 402)",
+    "NCCN (erro 403)",
+    "EASL (erro 404)",
+    "Abertura parcial: CONITEC notícias (lista vazia; consultas vigentes abriram, nenhuma nova desde 16/12), ANVISA e FEBRASGO (listas dinâmicas não carregaram), SBD e CBC (páginas sem notícias), SBI, AMIB, IDSA, KDIGO e AASLD (itens sem data), ESC e ESMO (páginas sem lista), ACC (erro 404; AHA abriu), calendário do PNI (sem data de atualização)"
+  ],
+  "blog": {
+    "importante": false,
+    "motivo": "O texto final do novo PCDT do Transtorno Bipolar ainda não está no site do Ministério da Saúde; só há a portaria e a versão preliminar da consulta pública, então não dá para conferir cada mudança de conduta na fonte oficial."
+  }
+}
