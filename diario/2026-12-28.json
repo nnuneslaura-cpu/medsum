@@ -40,5 +40,10 @@
   "blog": {
     "importante": false,
     "motivo": "Os itens do período são incorporações de medicamentos ao SUS (rituximabe no resgate do linfoma e imunossupressores no transplante), sem diretriz nova que mude conduta cobrada em prova."
+  },
+  "email": {
+    "status": "enviado",
+    "em": "2026-12-28T07:14:51-03:00",
+    "assunto": "📰 Radar do dia · 28/12: 2 novidades"
   }
 }
