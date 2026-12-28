@@ -1,0 +1,27 @@
+{
+  "edicao": 11,
+  "id_banco": "psu-mg-2025-q05",
+  "banca": "PSU-MG 2025, R1, questão 5",
+  "pergunta_resumo": "Conduta inicial inadequada na anemia grave com ferropenia na DRC.",
+  "enunciado": "Homem de 62 anos queixa-se de dispneia e dor torácica aos esforços e astenia por duas semanas. É portador de hipertensão arterial sistêmica e doença renal crônica (creatinina basal 2,9mg/dL; clearance de creatinina 24mL/min/1,73 m²). Exames de laboratório: hemoglobina 6,4g/dL; VCM 75fL; HCM 25pg; CHCM 29g/dL; RDW 16,5%; leucócitos 6.500/mm³; neutrófilos 3.560/mm³; ferritina 20pmol/L; índice de saturação da transferrina 6%. Assinale a alternativa que apresenta uma conduta inicial INADEQUADA:",
+  "alternativas": {
+    "A": "Prescrição de eritropoietina",
+    "B": "Prescrição de sal férrico parenteral",
+    "C": "Solicitação de endoscopia digestiva alta e colonoscopia",
+    "D": "Transfusão de concentrado de hemácias"
+  },
+  "gabarito": "A",
+  "gabarito_texto": "Prescrever eritropoetina é a conduta inicial inadequada: primeiro é preciso corrigir a deficiência absoluta de ferro.",
+  "comentario": "O gabarito continua A. A saturação da transferrina de 6% com ferritina muito baixa mostra deficiência absoluta de ferro. O novo PCDT de Anemia na DRC (Portaria Conjunta SAES/SCTIE nº 116/2026) coloca o ferro antes da alfaepoetina: ela é indicada com Hb de até 10 g/dL e ferro adequado, ou com Hb de até 9 g/dL durante a reposição, quando ainda há deficiência. Este paciente nem começou a repor o ferro, então a eritropoetina não é a conduta inicial. Como está sintomático (dor torácica e dispneia) com Hb de 6,4 g/dL, a transfusão é adequada, e a ferropenia em homem de 62 anos pede investigação do trato digestivo.",
+  "por_que_nao": {
+    "B": "Repor ferro na veia é adequado: há deficiência absoluta e o paciente tem DRC avançada.",
+    "C": "Ferropenia em homem de 62 anos exige investigar perda digestiva.",
+    "D": "Hb de 6,4 g/dL com dor torácica e dispneia justifica a transfusão."
+  },
+  "bonus_pergunta": "Pelo novo PCDT, qual é o alvo de hemoglobina no adulto em uso de alfaepoetina, e a partir de que valor de saturação ou ferritina se interrompe o ferro na veia?",
+  "bonus": "Alvo de Hb de 10 a 12 g/dL, sem passar de 13 g/dL. O ferro endovenoso é interrompido com saturação da transferrina acima de 40% ou ferritina acima de 800 ng/mL.",
+  "fonte": "PCDT da Anemia na Doença Renal Crônica, Portaria Conjunta SAES/SCTIE nº 116/2026 · https://www.gov.br/saude/pt-br/assuntos/pcdt/a/anemia-na-doenca-renal-cronica",
+  "tema": "Anemias",
+  "subtema": "Ferropenia absoluta na DRC: ferro antes da eritropoetina",
+  "origem": "Oficial"
+}
