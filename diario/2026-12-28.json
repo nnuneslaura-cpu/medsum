@@ -1,0 +1,44 @@
+{
+  "data": "2026-12-28",
+  "gerado_em": "2026-12-28T07:13:27-03:00",
+  "itens": [
+    {
+      "area": "Hematologia e Oncologia",
+      "fonte": "Ministério da Saúde 2026",
+      "titulo": "Rituximabe incorporado ao SUS na terapia de resgate do linfoma difuso de grandes células B (Portaria SCTIE/MS nº 83/2026)",
+      "o_que_mudou": "Até agora, a incorporação do rituximabe no SUS para esse linfoma não incluía a terapia de resgate (doença que volta ou não responde ao primeiro tratamento). A Portaria SCTIE/MS nº 83, publicada no DOU de 28/12/2026, incorpora o rituximabe também no resgate desses pacientes, após recomendação unânime da Conitec. O SUS tem até 180 dias para oferecer.",
+      "prova": "Linfoma difuso de grandes células B é o linfoma não Hodgkin mais comum no adulto, e o esquema de primeira linha é o R-CHOP (rituximabe mais CHOP).",
+      "roteiro": "O SUS acaba de ampliar o uso de um remédio que você precisa conhecer para a prova: o rituximabe. Saiu no Diário Oficial de hoje, 28 de dezembro, a portaria que incorpora o rituximabe na terapia de resgate do linfoma difuso de grandes células B, ou seja, quando a doença volta ou não responde ao primeiro tratamento. O SUS tem até 180 dias para oferecer. E como isso cai na prova? Lembre que o linfoma difuso de grandes células B é o linfoma não Hodgkin mais comum no adulto, e que o tratamento de primeira linha é o R-CHOP: rituximabe, ciclofosfamida, doxorrubicina, vincristina e prednisona. O rituximabe é um anticorpo anti-CD20. Toda segunda tem o Radar de Diretrizes, link na bio.",
+      "link": "https://www.in.gov.br/web/dou/-/portaria-sctie/ms-n-83-de-23-de-dezembro-de-2026-752693071"
+    },
+    {
+      "area": "Transplantes e Imunologia",
+      "fonte": "Ministério da Saúde 2026",
+      "titulo": "Imunossupressores de manutenção no transplante de órgãos sólidos e alentuzumabe na indução (Portarias SCTIE/MS nº 84 e nº 85/2026)",
+      "o_que_mudou": "No DOU de 28/12/2026, a Portaria SCTIE/MS nº 84 incorpora ao SUS sete imunossupressores para a manutenção após transplante de órgãos sólidos: tacrolimo, ciclosporina, sirolimo, everolimo, micofenolato de mofetila, micofenolato de sódio e azatioprina. A Portaria nº 85 incorpora o alentuzumabe só para a indução em transplante de intestino e multivisceral e não o incorpora para coração, pulmão, fígado, pâncreas e rim. O prazo para oferta é de até 180 dias.",
+      "prova": "A manutenção clássica do transplante combina inibidor de calcineurina (tacrolimo ou ciclosporina), antiproliferativo (micofenolato ou azatioprina) e corticoide; a nefrotoxicidade é o efeito adverso marcante dos inibidores de calcineurina.",
+      "roteiro": "Você sabe quais remédios seguram um órgão transplantado? Isso acabou de ganhar portaria nova no SUS. No Diário Oficial de hoje saíram duas decisões. A primeira incorpora sete imunossupressores para a manutenção depois do transplante de órgãos sólidos: tacrolimo, ciclosporina, sirolimo, everolimo, os dois micofenolatos e a azatioprina. A segunda incorpora o alentuzumabe só na indução do transplante de intestino e multivisceral. Para a prova, guarde o esquema clássico de manutenção: um inibidor de calcineurina, como tacrolimo ou ciclosporina, mais um antiproliferativo, como micofenolato, mais corticoide. E lembre que o efeito adverso que a banca adora nos inibidores de calcineurina é a nefrotoxicidade. Toda segunda tem o Radar de Diretrizes, link na bio.",
+      "link": "https://www.in.gov.br/web/dou/-/portaria-sctie/ms-n-84-de-23-de-dezembro-de-2026-752685499"
+    }
+  ],
+  "fontes_conferidas": 29,
+  "fontes_que_nao_abriram": [
+    "Diário Oficial da União (página de leitura do in.gov.br veio vazia e o resumo de legislação do Conasems de 25/12 só avisou instabilidade no DOU; atos de 28/12 conferidos abrindo cada portaria direto no DOU)",
+    "SBEM (erro 503)",
+    "SBPT (redirecionamento para imagem)",
+    "OPAS (página de notícias erro 404)",
+    "ACC (erro 404; AHA abriu)",
+    "ADA (erro 403; Standards of Care 2027 conferido pela nota oficial, publicado em 14/12, fora do período)",
+    "NICE (erro 403)",
+    "ACOG (erro 402)",
+    "AAP (erro 403)",
+    "USPSTF (erro 404)",
+    "NCCN (erro 403)",
+    "EASL (erro 404)",
+    "Abertura parcial: CONITEC notícias (lista vazia; consultas vigentes e PCDT abriram, nenhuma consulta nova desde 16/12), ANVISA e FEBRASGO (listas dinâmicas não carregaram), SBI, AMIB, KDIGO e AASLD (itens sem data), CBC e ESMO (páginas sem lista), IDSA (lista não carregou)"
+  ],
+  "blog": {
+    "importante": false,
+    "motivo": "Os itens do período são incorporações de medicamentos ao SUS (rituximabe no resgate do linfoma e imunossupressores no transplante), sem diretriz nova que mude conduta cobrada em prova."
+  }
+}
