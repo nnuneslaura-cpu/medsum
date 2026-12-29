@@ -1,0 +1,35 @@
+{
+  "data": "2026-12-29",
+  "gerado_em": "2026-12-29T07:13:12-03:00",
+  "itens": [
+    {
+      "area": "Oncologia",
+      "fonte": "Ministério da Saúde 2026",
+      "titulo": "SUS decide não incorporar o resfriamento do couro cabeludo para alopecia induzida por quimioterapia no câncer de mama (Portaria SCTIE/MS nº 87/2026)",
+      "o_que_mudou": "O resfriamento do couro cabeludo por sistema automatizado, usado para reduzir a queda de cabelo causada pela quimioterapia, estava em avaliação pela Conitec para pacientes com câncer de mama. A Portaria SCTIE/MS nº 87, publicada no DOU de 28/12/2026, decide não incorporar essa tecnologia ao SUS. A Conitec pode reavaliar o tema se surgirem fatos novos.",
+      "prova": "Alopecia é um efeito adverso comum da quimioterapia, típico de drogas como antraciclinas (doxorrubicina) e taxanos, muito usadas no câncer de mama; no SUS, a decisão de incorporar ou não uma tecnologia é publicada por portaria da SCTIE após recomendação da Conitec.",
+      "roteiro": "Sabe aquela touca gelada que tenta evitar a queda de cabelo na quimioterapia? O SUS acaba de decidir sobre ela. Saiu no Diário Oficial de 28 de dezembro a portaria que decide não incorporar ao SUS o resfriamento do couro cabeludo por sistema automatizado para a alopecia causada pela quimioterapia em pacientes com câncer de mama. A Conitec pode reavaliar se surgirem fatos novos. E como isso cai na prova? Lembre que a alopecia é um efeito adverso clássico das antraciclinas, como a doxorrubicina, e dos taxanos, drogas muito usadas no câncer de mama. E lembre o caminho no SUS: a Conitec recomenda e a secretaria publica a decisão em portaria. Toda segunda tem o Radar de Diretrizes, link na bio.",
+      "link": "https://www.in.gov.br/web/dou/-/portaria-sctie/ms-n-87-de-23-de-dezembro-de-2026-752679223"
+    }
+  ],
+  "fontes_conferidas": 28,
+  "fontes_que_nao_abriram": [
+    "CONITEC notícias (lista não carregou)",
+    "ANVISA notícias (lista não carregou; atos conferidos no DOU)",
+    "FEBRASGO (lista não carregou)",
+    "SBPT",
+    "SBD Dermatologia",
+    "AHA/ACC",
+    "ADA",
+    "GOLD",
+    "NICE",
+    "ACOG",
+    "USPSTF",
+    "NCCN",
+    "EASL"
+  ],
+  "blog": {
+    "importante": false,
+    "motivo": "O único item do dia é uma decisão de não incorporação ao SUS, que não muda conduta cobrada em prova."
+  }
+}
