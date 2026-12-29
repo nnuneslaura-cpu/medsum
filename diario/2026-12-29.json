@@ -31,5 +31,10 @@
   "blog": {
     "importante": false,
     "motivo": "O único item do dia é uma decisão de não incorporação ao SUS, que não muda conduta cobrada em prova."
+  },
+  "email": {
+    "status": "enviado",
+    "em": "2026-12-29T07:13:35-03:00",
+    "assunto": "📰 Radar do dia · 29/12: 1 novidade"
   }
 }
