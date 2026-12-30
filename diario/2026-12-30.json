@@ -42,5 +42,10 @@
   "blog": {
     "importante": false,
     "motivo": "As duas notas técnicas organizam e consolidam condutas (mpox e cuidado do idoso no calor) sem um novo critério, dose ou vacina, e mpox já virou post em 18/12."
+  },
+  "email": {
+    "status": "enviado",
+    "em": "2026-12-30T07:15:07-03:00",
+    "assunto": "📰 Radar do dia · 30/12: 2 novidades"
   }
 }
