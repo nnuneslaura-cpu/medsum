@@ -1,0 +1,46 @@
+{
+  "data": "2026-12-30",
+  "gerado_em": "2026-12-30T07:13:51-03:00",
+  "itens": [
+    {
+      "area": "Infectologia",
+      "fonte": "Ministério da Saúde 2026 (Nota Técnica nº 24/2026-DATHI/SVSA/MS)",
+      "titulo": "Mpox: nova nota técnica do Ministério da Saúde com orientações para os serviços diante do aumento de casos em 2026",
+      "o_que_mudou": "Com a alta de casos em 2026, sobretudo em SP e RJ, o Ministério reuniu numa nota única a definição de caso (válida para qualquer cepa), o manejo e as precauções. A nota afirma que o tecovirimat não reduziu tempo de cicatrização, mortalidade nem dor nos estudos e que não há antiviral com eficácia comprovada; o tratamento é sintomático e não se recomenda antibiótico profilático. Casos leves com lesões cobertas e máscara bem ajustada não precisam de isolamento domiciliar; contatos são monitorados por 21 dias, sem isolar os assintomáticos.",
+      "prova": "Mpox: tratamento de suporte (sem antiviral de eficácia comprovada), isolamento até a queda das crostas, contatos monitorados por 21 dias e notificação imediata; suspeita de mpox pede testagem para HIV e outras IST.",
+      "roteiro": "Mpox voltou a subir no Brasil, e o Ministério da Saúde soltou uma nota técnica nova sobre o assunto. O ponto que mais chama atenção: o tecovirimat não reduziu o tempo de cicatrização, nem a mortalidade, nem a dor nos estudos, e a nota diz que não existe antiviral com eficácia comprovada. Então o tratamento é de suporte, com analgesia e isolamento, e sem antibiótico profilático. O isolamento vai até as crostas caírem e a pele cicatrizar. Contato assintomático não fica isolado, mas é monitorado por 21 dias. E guarde isso para a prova: diante de suspeita de mpox, teste HIV e outras IST, ofereça PrEP se o HIV der não reagente, e a notificação é imediata. Toda segunda tem o Radar de Diretrizes, link na bio.",
+      "link": "https://www.gov.br/saude/pt-br/centrais-de-conteudo/publicacoes/notas-tecnicas/2026/nota-tecnica-no-24-2026-dathi-svsa-ms.pdf"
+    },
+    {
+      "area": "Geriatria / Medicina Preventiva",
+      "fonte": "Ministério da Saúde 2026 (Nota Técnica nº 23/2026-COPID/DGCI/SAPS/MS)",
+      "titulo": "Pessoa idosa e emergências climáticas: orientações para a Atenção Primária antes, durante e depois de ondas de calor, enchentes e secas",
+      "o_que_mudou": "A nota organiza o cuidado da pessoa idosa na APS em três fases (preparação, resposta e recuperação) diante de eventos climáticos extremos. Recomenda aplicar o IVCF-20 pelo menos uma vez por ano e manter no e-SUS APS a lista de idosos prioritários (IVCF-20 de 15 pontos ou mais, uso de oxigênio, hemodiálise, multimorbidade, entre outros). No calor, pede revisar diuréticos, dapagliflozina, IECA/BRA, anticolinérgicos, antipsicóticos e lítio, e diferenciar exaustão pelo calor de golpe de calor (confusão e temperatura acima de 40 °C).",
+      "prova": "Golpe de calor no idoso: alteração do nível de consciência com temperatura acima de 40 °C; diuréticos, iSGLT2, IECA/BRA, anticolinérgicos, antipsicóticos e lítio aumentam o risco no calor.",
+      "roteiro": "Onda de calor mata idoso, e o Ministério da Saúde acabou de publicar uma nota técnica sobre isso. A ideia é a Atenção Primária agir antes, durante e depois do evento. Antes: aplicar o IVCF-20 pelo menos uma vez por ano e manter a lista dos idosos prioritários, como quem tem IVCF-20 de 15 ou mais, usa oxigênio ou faz hemodiálise. Durante o calor, a nota manda revisar remédios de risco: diurético, dapagliflozina, IECA e BRA, anticolinérgico, antipsicótico e lítio. E na prova: exaustão pelo calor é mal-estar, sudorese, náusea e tontura; golpe de calor é confusão, convulsão ou perda de consciência com temperatura acima de 40 graus, e isso é emergência. Toda segunda tem o Radar de Diretrizes, link na bio.",
+      "link": "https://www.gov.br/saude/pt-br/centrais-de-conteudo/publicacoes/notas-tecnicas/2026/nota_tecnica_no-232026.pdf"
+    }
+  ],
+  "fontes_conferidas": 23,
+  "fontes_que_nao_abriram": [
+    "Diário Oficial da União (in.gov.br não resolve nesta nuvem; resumos de legislação do Conasems de 28 e 29/12 deram erro 500)",
+    "ANVISA notícias (lista dinâmica não carregou; busca não achou alerta após 23/12)",
+    "SBEM (erro 503)",
+    "SBD (página sem lista de notícias)",
+    "SBR (tela de verificação)",
+    "SBH (erro 404)",
+    "CBC (página sem lista)",
+    "SBCO (erro 404)",
+    "OPAS (erro 404)",
+    "NICE (erro 403)",
+    "ACOG (erro 402)",
+    "USPSTF (erro 404)",
+    "ESMO (página sem lista)",
+    "NCCN (erro 403)",
+    "Abertura parcial: CONITEC notícias (lista vazia; consultas públicas vigentes e página de PCDT abriram, nada novo no período), SBI, AMIB, KDIGO, IDSA e AAP (itens sem data)"
+  ],
+  "blog": {
+    "importante": false,
+    "motivo": "As duas notas técnicas organizam e consolidam condutas (mpox e cuidado do idoso no calor) sem um novo critério, dose ou vacina, e mpox já virou post em 18/12."
+  }
+}
