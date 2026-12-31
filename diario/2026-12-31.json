@@ -1,0 +1,28 @@
+{
+  "data": "2026-12-31",
+  "gerado_em": "2026-12-31T07:12:56-03:00",
+  "itens": [],
+  "fontes_conferidas": 22,
+  "fontes_que_nao_abriram": [
+    "ANVISA notícias (lista dinâmica não carregou)",
+    "SBD (erro 404; portal sem lista de notícias)",
+    "SBEM (erro 503)",
+    "SBPT (redirecionamento para imagem)",
+    "FEBRASGO (lista dinâmica não carregou)",
+    "SBR (tela de verificação)",
+    "CBC (página sem lista)",
+    "OPAS (erro 404)",
+    "ACC (erro 404; AHA abriu)",
+    "NICE (erro 403)",
+    "ACOG (erro 402)",
+    "AAP (erro 403)",
+    "USPSTF (erro 404)",
+    "ESMO (páginas sem lista)",
+    "NCCN (erro 403)",
+    "Abertura parcial: Diário Oficial da União (in.gov.br não carrega nesta nuvem; atos de 29 e 30/12 conferidos pelos resumos de legislação diária do Conasems, nenhum PCDT, incorporação ou vacina; edição de 31/12 ainda não conferida), CONITEC notícias (lista vazia; consultas públicas vigentes e página de PCDT abriram, nenhuma consulta nova desde 16/12), SBI, AMIB, KDIGO, CDC e IDSA (itens sem data)"
+  ],
+  "blog": {
+    "importante": false,
+    "motivo": "Nenhuma diretriz nova ou atualizada com mudança de conduta foi publicada nas fontes oficiais entre 29 e 31/12."
+  }
+}
