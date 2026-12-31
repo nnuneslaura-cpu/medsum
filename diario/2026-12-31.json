@@ -24,5 +24,10 @@
   "blog": {
     "importante": false,
     "motivo": "Nenhuma diretriz nova ou atualizada com mudança de conduta foi publicada nas fontes oficiais entre 29 e 31/12."
+  },
+  "email": {
+    "status": "enviado",
+    "em": "2026-12-31T07:13:47-03:00",
+    "assunto": "📰 Radar do dia · 31/12: nada novo"
   }
 }
