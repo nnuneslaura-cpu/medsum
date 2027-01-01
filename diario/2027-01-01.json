@@ -35,5 +35,10 @@
   "blog": {
     "importante": false,
     "motivo": "O único item do dia é uma nota técnica de organização do serviço na onda de calor, sem novo critério, dose, vacina ou tratamento."
+  },
+  "email": {
+    "status": "enviado",
+    "em": "2027-01-01T07:13:50-03:00",
+    "assunto": "📰 Radar do dia · 01/01: 1 novidade"
   }
 }
