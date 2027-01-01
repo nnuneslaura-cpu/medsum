@@ -1,0 +1,39 @@
+{
+  "data": "2027-01-01",
+  "gerado_em": "2027-01-01T07:13:24-03:00",
+  "itens": [
+    {
+      "area": "Medicina Preventiva / Saúde Coletiva",
+      "fonte": "Ministério da Saúde 2026 (Nota Técnica nº 26/2026-COAE/CGESCO/DESF/SAPS/MS)",
+      "titulo": "Calor extremo: nota técnica orienta como a Atenção Primária deve se organizar durante as ondas de calor",
+      "o_que_mudou": "Antes, as orientações sobre calor na APS estavam espalhadas em guias e cartilhas. Agora a SAPS publicou, em 31/12, uma nota única para gestores e equipes: atendimentos e visitas domiciliares de preferência antes das 10h e depois das 16h, UBS como ponto de hidratação e resfriamento aberto a qualquer pessoa, guarda temporária de insulina na UBS para quem não tem geladeira ou ficou sem energia, e busca ativa dos grupos vulneráveis. A nota também pede monitorar os alertas meteorológicos e proteger os ACS e ACE que trabalham ao ar livre.",
+      "prova": "Grupos prioritários na onda de calor: idosos que moram sozinhos ou acamados, crianças de até 2 anos, gestantes e lactantes, doentes crônicos (cardiovasculares, respiratórios, renais e diabetes), pessoas com deficiência ou transtorno mental, trabalhadores ao ar livre e população em situação de rua.",
+      "roteiro": "Onda de calor chegando: você sabe o que a UBS deve fazer? O Ministério da Saúde publicou no dia 31 uma nota técnica só sobre isso. Primeiro, reorganizar a agenda: atendimentos e visitas domiciliares de preferência antes das 10 e depois das 16 horas, sem fechar o acolhimento da demanda espontânea. Segundo, a UBS vira ponto de hidratação e resfriamento, aberta para qualquer pessoa, sem agendamento. Terceiro, a unidade pode guardar a insulina de quem não tem geladeira ou ficou sem luz. E o que cai na prova: quem são os prioritários na busca ativa. Idoso que mora sozinho ou acamado, criança até dois anos, gestante e lactante, doente crônico, pessoa com deficiência ou transtorno mental, quem trabalha ao ar livre e população em situação de rua. Toda segunda tem o Radar de Diretrizes, link na bio.",
+      "link": "https://www.gov.br/saude/pt-br/centrais-de-conteudo/publicacoes/notas-tecnicas/2026/nota-tecnica-no-26-2026.pdf"
+    }
+  ],
+  "fontes_conferidas": 26,
+  "fontes_que_nao_abriram": [
+    "CONITEC notícias (lista vazia; página de PCDT e consultas públicas vigentes abriram, nada novo no período)",
+    "ANVISA notícias (lista dinâmica não carregou)",
+    "FEBRASGO (lista dinâmica não carregou)",
+    "SBEM (erro 503)",
+    "SBPT (redirecionamento para imagem)",
+    "SBH (erro 404)",
+    "CBC/SBCO (sem lista de notícias)",
+    "PNI/Calendário de Vacinação (página sem data de atualização)",
+    "AHA (erro 403; ACC abriu)",
+    "NICE (erro 403)",
+    "ACOG (erro 402)",
+    "AAP (erro 403)",
+    "USPSTF (erro 404)",
+    "ESMO (erro 404)",
+    "NCCN (erro 403)",
+    "EASL (erro 404)",
+    "Abertura parcial: Diário Oficial da União (in.gov.br não carrega nesta nuvem; atos de 30 e 31/12 conferidos pela legislação diária do Conasems, nenhum PCDT, incorporação ou vacina; sem edição em 01/01), SBI, AMIB, AASLD, IDSA e KDIGO (itens sem data)"
+  ],
+  "blog": {
+    "importante": false,
+    "motivo": "O único item do dia é uma nota técnica de organização do serviço na onda de calor, sem novo critério, dose, vacina ou tratamento."
+  }
+}
